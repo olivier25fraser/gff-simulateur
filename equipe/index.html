@@ -351,10 +351,11 @@ html{scroll-behavior:smooth}
 .eq-card svg{flex-shrink:0;color:var(--gold)}
 @media(max-width:680px){.eq-grid{grid-template-columns:1fr}}
 </style>
+<link rel="stylesheet" href="/assets/menu.css">
 </head>
 <body>
 <nav><div class="nav-logo"><a href="/"><img src="/assets/logo-nav.png" width="217" height="76" alt="Groupe Financier Formule" fetchpriority="high"></a></div>
-  <div class="nav-links"><a href="/#services">Services</a><a href="/#pourquoi">Notre approche</a><a href="/#processus">Processus</a><a href="/#contact">Contact</a><a href="/equipe/" class="nav-active">Notre équipe</a><a href="/espace-client/" class="nav-conseiller">Espace client</a><a href="/#contact" class="nav-cta">Prendre rendez-vous</a></div></nav>
+  <div class="nav-links"><a href="/#services">Services</a><a href="/#pourquoi">Notre approche</a><a href="/#processus">Processus</a><a href="/equipe/" class="nav-active">Notre équipe</a><a href="/#contact">Contact</a><a href="/espace-client/" class="nav-conseiller">Espace client</a><a href="/#contact" class="nav-cta">Prendre rendez-vous</a></div><button class="nav-burger" type="button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button></nav>
 <main class="pg">
 <div class="crumb"><a href="/">Accueil</a> › Notre équipe</div>
 <h1>Notre équipe</h1>
@@ -420,5 +421,6 @@ fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlenco
 </script>
 
 <footer><div style="max-width:1200px;margin:0 auto"><div class="footer-top"><img src="/assets/logo-footer.png" width="183" height="64" loading="lazy" decoding="async" style="height:38px;width:auto" alt="Groupe Financier Formule"><div class="footer-links"><a href="/#services">Services</a><a href="/#pourquoi">Notre approche</a><a href="/#processus">Processus</a><a href="/#contact">Contact</a></div></div><div class="footer-bottom"><p>© 2026 Groupe Financier Formule | Cabinet de services financiers. Tous droits réservés.</p><p>9562-4698 Québec inc.</p></div></div></footer>
+<script src="/assets/menu.js" defer></script>
 </body>
 </html>
