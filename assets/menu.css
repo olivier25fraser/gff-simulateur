@@ -3,10 +3,14 @@
 body.menu-open .nav-burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 body.menu-open .nav-burger span:nth-child(2){opacity:0}
 body.menu-open .nav-burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-@media(max-width:768px){
+@media(max-width:1180px){
+  .nav-links{display:none!important}
   .nav-burger{display:block}
   body.menu-open .nav-links{display:flex!important;position:fixed;top:var(--nav-h,72px);left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#fff;padding:6px 6% 22px;box-shadow:0 18px 30px rgba(0,0,0,.12);border-top:1px solid #eee;max-height:calc(100vh - var(--nav-h,72px));overflow-y:auto;z-index:100}
   body.menu-open .nav-links a{padding:15px 2px;font-size:16px;border-bottom:1px solid #f0f0f0;text-align:left}
   body.menu-open .nav-links a.nav-conseiller,body.menu-open .nav-links a.nav-cta{margin-top:12px;text-align:center;border-bottom:0;padding:13px 16px}
 }
 body.menu-open nav{z-index:1000!important;overflow:visible!important}
+
+.nav-links a{white-space:nowrap}
+@media(min-width:1181px) and (max-width:1340px){.nav-links{gap:18px!important}nav{padding:0 3%!important}}
