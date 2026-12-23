@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="fr-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="GFF Finances">
+<meta name="theme-color" content="#0F0F0F">
+<link rel="icon" href="/favicon.ico">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<title>GFF Finances</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Public+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{--noir:#0F0F0F;--encre:#1B1A17;--gris:#6A655B;--ligne:#E4DED0;--creme:#FAF7EF;--or:#8A6600;--or-vif:#F2BE54;--blanc:#fff;--vert:#1C6B45;--rouge:#A8322A;--bas:calc(64px + env(safe-area-inset-bottom))}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16px/1.45 "Public Sans",system-ui,sans-serif;color:var(--encre);background:var(--creme);padding-bottom:calc(var(--bas) + 16px);min-height:100vh}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+:focus-visible{outline:3px solid var(--or-vif);outline-offset:2px}
+[hidden]{display:none!important}
+.haut{background:var(--noir);color:#fff;padding:calc(10px + env(safe-area-inset-top)) 16px 10px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:5}
+.haut img{height:34px;width:auto;margin-right:auto}
+.haut select{background:#262522;color:#fff;border:1px solid #4a473f;border-radius:8px;height:40px;padding:0 8px;font-weight:600}
+main{max-width:1180px;margin:0 auto;padding:20px 16px;display:grid;gap:32px}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.15}
+h1{font-size:26px}h2{font-size:20px}
+.avis{background:#FFF3D6;border:1px solid #E5C371;border-radius:10px;padding:12px 14px;max-width:1148px;margin:16px auto 0}
+.avis a{color:inherit;font-weight:700}
+main>*{min-width:0}
+.types{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:16px 0}
+.puce{height:44px;padding:0 8px;border:1px solid var(--ligne);background:#fff;border-radius:10px;font-weight:600;white-space:nowrap}
+.puce[aria-pressed=true]{background:var(--noir);color:#fff;border-color:var(--noir)}
+form{display:grid;gap:16px}
+label,.etiq{display:block;font-size:14px;font-weight:600;color:var(--gris);margin-bottom:6px}
+.champ{width:100%;height:48px;border:1px solid #CFC7B5;border-radius:10px;background:#fff;padding:0 14px;min-width:0;-webkit-appearance:none;appearance:none}
+select.champ{background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236A655B' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right 14px center;padding-right:36px}
+.montant{height:64px;font:600 30px Fraunces,Georgia,serif;font-variant-numeric:tabular-nums}
+.deux{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.aide{font-size:14px;color:var(--gris);margin-top:6px;min-height:20px}
+.principal{height:52px;border-radius:10px;background:var(--noir);color:#fff;font-weight:700;padding:0 20px}
+.principal:disabled{opacity:.55;cursor:default}
+.second{height:44px;border-radius:10px;border:1px solid #CFC7B5;background:#fff;font-weight:600;padding:0 16px}
+.danger{color:var(--rouge)}
+.erreur{color:var(--rouge);font-weight:600}
+.liste{list-style:none;padding:0}
+.mois{display:flex;justify-content:space-between;font-weight:700;padding:20px 0 8px;border-bottom:2px solid var(--noir)}
+.ligne{width:100%;text-align:left;display:grid;grid-template-columns:44px 1fr auto;gap:10px;align-items:center;padding:11px 0;border-bottom:1px solid var(--ligne)}
+.ligne:hover{background:#F3EDDD}
+.jour{font-weight:600;color:var(--gris);font-variant-numeric:tabular-nums}
+.quoi{min-width:0;overflow-wrap:anywhere;font-weight:600}
+.quoi small{display:block;font-weight:400;font-size:14px;color:var(--gris)}
+.somme{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;text-align:right}
+.plus{color:var(--vert)}
+.filtres{display:grid;gap:10px;margin:14px 0 4px}
+.resultat{color:var(--gris);font-size:14px}
+.chiffres{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px 24px;margin:18px 0 28px;border-top:2px solid var(--noir);padding-top:16px}
+.chiffres dt{font-size:14px;color:var(--gris)}
+.chiffres dd{margin:2px 0 0;font:600 23px Fraunces,Georgia,serif;font-variant-numeric:tabular-nums}
+.defile{overflow-x:auto;margin:10px -16px 30px;padding:0 16px}
+table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th,td{padding:9px 8px;text-align:right;white-space:nowrap;border-bottom:1px solid var(--ligne)}
+th:first-child,td:first-child{text-align:left;position:sticky;left:0;background:var(--creme);padding-left:0}
+thead th{color:var(--gris);font-weight:600}
+tfoot td,.total{font-weight:700}
+tfoot td{border-top:2px solid var(--noir);border-bottom:0}
+.zero{color:#B3AB99}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+.vide{padding:28px 0;color:var(--gris)}
+nav{position:fixed;inset:auto 0 0;background:#fff;border-top:1px solid var(--ligne);display:grid;grid-template-columns:repeat(3,1fr);height:var(--bas);padding-bottom:env(safe-area-inset-bottom);z-index:5}
+nav button{font-weight:600;color:var(--gris);border-top:3px solid transparent}
+nav button[aria-current=page]{color:var(--noir);border-color:var(--or-vif)}
+dialog{border:0;border-radius:14px;padding:22px 18px;width:min(520px,calc(100vw - 24px));max-height:calc(100dvh - 32px);margin:auto;color:inherit;background:var(--creme)}
+dialog::backdrop{background:rgba(15,15,15,.55)}
+dialog h2{margin-bottom:14px}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(var(--bas) + 12px);background:var(--noir);color:#fff;border-radius:10px;padding:6px 8px 6px 16px;display:flex;align-items:center;gap:12px;z-index:9;width:max-content;max-width:calc(100vw - 24px);min-height:48px}
+.toast button{color:var(--or-vif);font-weight:700;height:40px;padding:0 10px}
+@media(min-width:960px){
+ body{padding-bottom:40px}
+ main{grid-template-columns:350px 1fr;gap:56px;padding-top:32px;align-items:start}
+ #v-saisir{display:block!important;position:sticky;top:92px}
+ #recents{display:none}
+ nav{position:static;grid-column:2;height:auto;padding:0;background:none;border:0;border-bottom:1px solid var(--ligne);grid-template-columns:auto auto 1fr;justify-items:start;gap:24px;margin-bottom:-8px}
+ nav button{height:44px;border-top:0;border-bottom:3px solid transparent}
+ nav [data-vue=saisir]{display:none}
+ #v-mouvements,#v-sommaire{grid-column:2}
+ .filtres{grid-template-columns:1fr 1fr}
+ .chiffres{grid-template-columns:repeat(3,1fr)}
+ .defile{margin-inline:0;padding-inline:0}
+ .toast{bottom:24px}
+ #v-saisir{grid-row:1/span 3}
+}
+</style>
+</head>
+<body>
+<header class="haut">
+  <img src="/assets/logo-footer.png" alt="Groupe Financier Formule" width="97" height="34">
+  <select id="annee" aria-label="Année"></select>
+  <select id="moi" aria-label="Qui saisit"><option value="">Qui êtes-vous?</option><option>Olivier</option><option>Maxime</option></select>
+</header>
+<div id="avis" class="avis" role="alert" hidden></div>
+<main>
+  <nav aria-label="Sections">
+    <button type="button" data-vue="saisir">Saisir</button>
+    <button type="button" data-vue="mouvements">Mouvements</button>
+    <button type="button" data-vue="sommaire">Sommaire</button>
+  </nav>
+  <section id="v-saisir">
+    <h1>Nouvelle saisie</h1>
+    <div id="hote-saisie"></div>
+    <div id="recents"><h2 style="margin-top:32px">Dernières saisies</h2><ul class="liste" id="liste-recents"></ul></div>
+  </section>
+  <section id="v-mouvements" hidden>
+    <h1>Mouvements</h1>
+    <div class="filtres">
+      <select class="champ" id="f-type" aria-label="Type de mouvement"></select>
+      <input class="champ" id="f-texte" type="search" placeholder="Chercher un nom ou un montant" aria-label="Chercher">
+    </div>
+    <p class="resultat" id="f-resultat"></p>
+    <ul class="liste" id="liste"></ul>
+  </section>
+  <section id="v-sommaire" hidden>
+    <h1 id="titre-sommaire">Sommaire</h1>
+    <dl class="chiffres" id="chiffres"></dl>
+    <div id="tableaux"></div>
+    <h2>Fichiers</h2>
+    <div class="actions" style="margin-top:12px">
+      <button type="button" class="principal" id="exporter">Exporter en Excel</button>
+      <button type="button" class="second" id="importer" style="height:52px">Importer la fiche Excel</button>
+      <input type="file" id="fichier" accept=".xlsx" hidden>
+    </div>
+  </section>
+</main>
+<dialog id="dlg"></dialog>
+<div id="toast" class="toast" role="status" hidden></div>
+<datalist id="noms"></datalist>
+<script src="finances.js"></script>
+</body>
+</html>

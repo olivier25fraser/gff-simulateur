@@ -87,7 +87,8 @@ async function verifier() {
   } catch (e) { ok = false; }
 
   if (ok) {
-    window.location.href = '/conseiller/app.html';
+    window.location.href = new URLSearchParams(window.location.search).get('retour') === '/conseiller/finances/'
+      ? '/conseiller/finances/' : '/conseiller/app.html';
   } else {
     err.style.display = 'block';
     champ.value = '';

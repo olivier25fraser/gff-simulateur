@@ -99,17 +99,23 @@ export default async (request: Request, context: { next: () => Promise<Response>
     });
   }
 
+  // Page a ouvrir apres la connexion
+  const FINANCES = "/conseiller/finances/";
+  const retour = url.searchParams.get("retour") === FINANCES ? FINANCES : "/conseiller/app.html";
+
   const connecte = configure ? await sessionValide(request, secret!) : false;
 
   if (estPageConnexion) {
     if (connecte) {
-      return new Response(null, { status: 302, headers: { Location: "/conseiller/app.html", "Cache-Control": "no-store" } });
+      return new Response(null, { status: 302, headers: { Location: retour, "Cache-Control": "no-store" } });
     }
     return context.next();
   }
 
   if (!connecte) {
-    return new Response(null, { status: 302, headers: { Location: "/conseiller/", "Cache-Control": "no-store" } });
+    const versFinances = path === "/conseiller/finances" || path === FINANCES;
+    const connexion = versFinances ? "/conseiller/?retour=/conseiller/finances/" : "/conseiller/";
+    return new Response(null, { status: 302, headers: { Location: connexion, "Cache-Control": "no-store" } });
   }
 
   const reponse = await context.next();
