@@ -1131,6 +1131,71 @@ body.dark #pane-retraite .rt-scen td.em{background:#2a2000;color:#fff}
 .tab:hover{color:#fff;background:rgba(255,255,255,.05)}
 .tab.on{color:var(--gold-br)}
 /* Bandeau de résumé (même composant que le verdict de Planification retraite) */
+/* ══ REER (refonte janv. 2027) ══ */
+#pane-reer{--rt-gold:#BF8F00;--rt-gold-br:#D4A800;--rt-line:rgba(191,143,0,.22);--c-imp:#BF8F00;--c-aid:#2E75B6;--rx-bg:#fff;--rx-tx:#0F0F0F;--rx-mu:#595959;--rx-ln:#E4E0D6;--rx-soft:#FBF8F1}
+body.dark #pane-reer{--c-aid:#3F86C8;--rx-bg:#1a1a1a;--rx-tx:#f2f2f2;--rx-mu:#b5b5b5;--rx-ln:#383838;--rx-soft:#242424}
+.rx-top{display:flex;justify-content:space-between;align-items:flex-end;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.rx-top h2{font-family:'DM Serif Display',serif;font-weight:400;font-size:32px;line-height:1.1;color:var(--rx-tx)}
+.rx-top p{font-size:14px;color:var(--rx-mu);margin-top:4px}
+.rx-acts,.rx-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+body.dark #pane-reer .rt-chip:not(.gold){background:#1a1a1a;color:#eee;border-color:#555}
+.rx-modes{display:grid;grid-template-columns:1fr 1fr;gap:5px;padding:5px;border-radius:14px;background:var(--rx-bg);border:1px solid var(--rx-ln)}
+.rx-modes button{font:inherit;border:0;background:transparent;color:var(--rx-tx);padding:12px 8px;border-radius:10px;cursor:pointer}
+.rx-modes b{display:block;font-size:15px}.rx-modes span{font-size:12.5px;color:var(--rx-mu)}
+.rx-modes button.on{background:#0F0F0F;color:#fff;box-shadow:inset 0 -3px 0 var(--rt-gold-br)}.rx-modes button.on span{color:#d8d2c2}
+#pane-reer button:focus-visible,#pane-reer summary:focus-visible,#pane-reer input:focus-visible,#pane-reer select:focus-visible{outline:2px solid var(--rt-gold);outline-offset:2px}
+.rx-year{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0 18px;font-size:13.5px;color:var(--rx-mu)}
+.rx-year label{font-weight:700;color:var(--rx-tx)}
+.rx-year select{font:inherit;font-weight:700;height:36px;padding:0 10px;border-radius:8px;border:1.5px solid var(--rx-ln);background:var(--rx-bg);color:var(--rx-tx)}
+.rx-layout{display:grid;grid-template-columns:minmax(320px,5fr) 7fr;gap:22px;align-items:start}
+.rx-in,.rx-out{min-width:0}
+.rx-step,.rx-acc,.rx-box{background:var(--rx-bg);border:1px solid var(--rx-ln);border-radius:14px;margin-bottom:12px;color:var(--rx-tx)}
+.rx-step>summary,.rx-acc>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:14px 18px}
+.rx-step>summary::-webkit-details-marker,.rx-acc>summary::-webkit-details-marker{display:none}
+.rx-step>summary::after,.rx-acc>summary::after{content:'';width:8px;height:8px;border-right:2px solid var(--rx-mu);border-bottom:2px solid var(--rx-mu);transform:rotate(45deg);margin:-4px 3px 0 auto;flex:none}
+.rx-step[open]>summary::after,.rx-acc[open]>summary::after{transform:rotate(225deg);margin-top:5px}
+.rx-step i{flex:none;width:30px;height:30px;border-radius:50%;background:#0F0F0F;color:#E8C468;font-style:normal;font-weight:800;font-size:13px;display:grid;place-items:center}
+.rx-step i.g{background:var(--rt-gold);color:#fff}
+.rx-step b{font-size:15.5px;display:block}.rx-step small{display:block;font-size:12.5px;color:var(--rx-mu);line-height:1.4}
+.rx-acc>summary{font-weight:700;font-size:15px;flex-wrap:nowrap}.rx-acc>summary small{font-weight:400;font-size:12.5px;color:var(--rx-mu);margin-left:2px}
+.rx-b{padding:2px 18px 18px}
+.rx-g{display:grid;grid-template-columns:1fr 1fr;gap:0 14px;align-items:end}
+.pane#pane-reer .rx-b .field label{font-size:12.5px;font-weight:600;letter-spacing:0;text-transform:none;color:var(--rx-tx);line-height:1.3}
+.pane#pane-reer .rx-b .field input,.pane#pane-reer .rx-b .field select{height:44px;font-size:16px;border-radius:9px;background:var(--rx-bg);color:var(--rx-tx);border-color:var(--rx-ln)}
+#pane-reer .freq-btn{font-size:12.5px;padding:10px 4px}
+.rx-h{font-size:12.5px;line-height:1.5;color:var(--rx-mu);margin:4px 0 0}.rx-h.bad{color:#B3261E;font-weight:700}body.dark .rx-h.bad{color:#ff9a90}
+.rx-ages{display:flex;gap:10px;flex-wrap:wrap}.rx-ages .field{margin:0;width:92px}
+#pane-reer[data-mode=cot] .rx-ret,#pane-reer[data-mode=ret] .rx-cot,#pane-reer:not(.duo) .rx-duo{display:none!important}
+.rx-card{background:#0F0F0F;color:#fff;border-radius:16px;padding:24px 26px;margin-bottom:12px;border-top:4px solid var(--rt-gold)}
+.rx-card .k{font-size:14px;color:#e6e0d0}.rx-card .v{font-family:'DM Serif Display',serif;font-size:60px;line-height:1.1;color:#fff}
+.rx-card p{font-size:14px;line-height:1.5;color:#d9d4c8}
+.rx-card .bar{display:flex;gap:2px;height:9px;margin:16px 0 10px}.rx-card .bar i{display:block;min-width:3px;border-radius:3px}
+.rx-card .l{display:flex;justify-content:space-between;gap:12px;font-size:14.5px;padding:4px 0}.rx-card .l span{display:flex;gap:8px;align-items:center}.rx-card .l b{white-space:nowrap}
+.rx-dot{width:10px;height:10px;border-radius:3px;display:inline-block;flex:none}
+.rx-card .net{display:flex;justify-content:space-between;align-items:center;gap:10px;border:1px solid #5b4a17;background:#1e1a0e;border-radius:10px;padding:12px 16px;margin:12px 0}
+.rx-card .net b{font-family:'DM Serif Display',serif;font-weight:400;font-size:27px;color:#E8C468;white-space:nowrap}
+.rx-card .w{background:#4a1512;color:#ffe3df;border-radius:10px;padding:10px 14px;margin-top:12px;font-size:13.5px}
+.rx-slide{padding:16px 18px}.rx-slh{display:flex;justify-content:space-between;font-size:14.5px;font-weight:600}.rx-slr{display:flex;gap:12px;align-items:center;margin-top:8px}
+.rx-slr button{flex:none;width:44px;height:44px;border-radius:10px;border:0;background:#0F0F0F;color:#fff;font-size:20px;cursor:pointer}body.dark .rx-slr button{background:#3a3a3a}
+.rx-slr input{flex:1;min-width:0;accent-color:var(--rt-gold);height:32px}
+.rx-row{margin-bottom:12px}
+.rx-t{width:100%;border-collapse:collapse;font-size:13.5px}.rx-t th{font-size:12px;font-weight:600;color:var(--rx-mu);text-align:right;padding:6px 6px 8px}.rx-t th:first-child,.rx-t td:first-child{text-align:left;padding-left:0}
+.rx-t td{text-align:right;padding:8px 6px;border-top:1px solid var(--rx-ln);font-variant-numeric:tabular-nums}.rx-t td:not(:first-child){white-space:nowrap}.rx-t td:last-child,.rx-t th:last-child{padding-right:0}
+.rx-t .s td{font-weight:700;font-size:12.5px;color:var(--rx-mu);padding-top:14px;border-top:0}.rx-t .tot td{font-weight:800;border-top:2px solid var(--rt-gold)}.rx-t .me td{background:var(--rx-soft);font-weight:700}
+.rx-tabs{display:grid;grid-template-columns:1fr 1fr;border:1.5px solid var(--rx-ln);border-radius:10px;overflow:hidden;margin-bottom:12px}.rx-tabs button{font:inherit;font-size:13.5px;font-weight:600;border:0;background:transparent;color:var(--rx-tx);padding:11px;cursor:pointer}.rx-tabs .on{background:#0F0F0F;color:#fff}body.dark .rx-tabs .on{background:#3a3a3a}
+.rx-leg{display:flex;gap:6px 18px;flex-wrap:wrap;font-size:12.5px;color:var(--rx-mu)}.rx-leg span{display:flex;gap:6px;align-items:center}
+.rx-plot{position:relative;margin:6px 0 12px}.rx-plot svg{display:block;width:100%;touch-action:pan-y}.rx-plot text{font-family:'DM Sans',sans-serif;font-size:11.5px;fill:var(--rx-mu)}
+.rx-tip{position:absolute;top:4px;pointer-events:none;background:#0F0F0F;color:#fff;font-size:12.5px;line-height:1.5;border-radius:8px;padding:8px 11px;opacity:0;white-space:nowrap;border:1px solid #444}
+.rx-say{font-size:14.5px;line-height:1.55;background:var(--rx-soft);border-radius:10px;padding:12px 15px;margin:4px 0 12px;color:var(--rx-tx)}
+.rx-vs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}.rx-vs div{border:1px solid var(--rx-ln);border-radius:10px;padding:12px 14px;font-size:13px;color:var(--rx-mu)}.rx-vs div.win{border:2px solid var(--rt-gold)}.rx-vs b{display:block;font-family:'DM Serif Display',serif;font-weight:400;font-size:25px;color:var(--rx-tx)}
+#rx-hyp ul{padding-left:18px;font-size:13px;line-height:1.6;color:var(--rx-mu)}
+@media(max-width:900px){.rx-layout{grid-template-columns:1fr}}
+@media(max-width:520px){.rx-g{gap:0 10px}.rx-card{padding:20px}.rx-card .v{font-size:50px}.rx-acc>summary{display:grid;grid-template-columns:1fr auto;row-gap:0}.rx-acc>summary small{grid-row:2;margin:0}.rx-t{font-size:12.5px}.rx-t td,.rx-t th{padding-left:3px;padding-right:3px}}
+.pane#pane-reer .rx-b .field input:focus,.pane#pane-reer .rx-b .field select:focus{border-color:var(--rt-gold)}
+body.dark #pane-reer .freq-btn.on,body.dark #pane-reer .rx-tabs .on{background:#BF8F00;border-color:#BF8F00;color:#0F0F0F}
+body.dark .rx-modes button.on{background:#2e2816}
+.rx-plus{border-top:1px solid var(--rx-ln);margin-top:14px}.rx-plus>summary{cursor:pointer;font-size:13.5px;font-weight:600;padding:12px 0 6px;color:var(--rx-tx)}
+
 .v2-hero{margin:4px 0 20px}
 .v2-hero .rt-verdict{margin-bottom:0}
 .pane:not(#pane-retraite) .tbl td:not(:first-child){white-space:nowrap}
@@ -1397,121 +1462,143 @@ body.dark #pane-retraite .rt-scen td.em{background:#2a2000;color:#fff}
 </div>
 
 <!-- ═══════ REER ═══════ -->
-<div id="pane-reer" class="pane">
-  <button class="print-btn" onclick="printPane('reer','Analyse REER — Profil fiscal')"><svg viewBox="0 0 24 24" style="width:16px;height:16px;stroke:#BF8F00;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg> Imprimer / Sauvegarder en PDF</button>
-
-  <div class="card">
-    <div class="ch nv">Votre situation</div>
-    <div class="cb">
-      <div class="field" style="margin-bottom:16px">
-        <label>Situation familiale</label>
-        <div class="freq-group">
-          <button type="button" class="freq-btn on" id="rr-sit-seul" onclick="setSituationReer('seul')">Célibataire</button>
-          <button type="button" class="freq-btn" id="rr-sit-couple" onclick="setSituationReer('couple')">En couple</button>
-        </div>
-      </div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:0 16px">
-        <div>
-          <div style="font-size:10px;font-weight:700;color:var(--gry);text-transform:uppercase;letter-spacing:.4px;margin-bottom:8px">Vous</div>
-          <div class="field"><label>Revenu brut annuel ($)</label><input type="number" id="rr-rev" value="75000" min="0" oninput="calcReer()"></div>
-          <div class="field"><label>Âge actuel</label><input type="number" id="rr-age" value="35" min="18" max="75" oninput="calcReer()"></div>
-          <div class="field"><label>Âge de retraite prévu</label><input type="number" id="rr-ret" value="65" min="50" max="75" oninput="calcReer()"></div>
-          <div class="field"><label>Enfants à charge</label><input type="number" id="rr-enf" value="0" min="0" max="10" oninput="updateEnfantsAges();calcReer()"></div>
-          <div id="rr-enfants-ages" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px"></div>
-        </div>
-        <div id="rr-conjoint-col" style="display:none">
-          <div style="font-size:10px;font-weight:700;color:var(--gold-br);text-transform:uppercase;letter-spacing:.4px;margin-bottom:8px">Conjoint(e)</div>
-          <div class="field"><label>Revenu brut annuel ($)</label><input type="number" id="rr-rev2" value="0" min="0" oninput="calcReer()"></div>
-        </div>
-      </div>
+<div id="pane-reer" class="pane rx" data-mode="cot">
+  <div class="rx-top">
+    <div><h2>REER</h2><p>Ce que la cotisation rapporte en impôt et en allocations, pour tout le ménage.</p></div>
+    <div class="rx-acts">
+      <button type="button" class="rt-chip" onclick="rxNouveau()">Nouvelle simulation</button>
+      <button type="button" class="rt-chip" onclick="rxExemple()">Exemple : famille</button>
+      <button type="button" class="rt-chip gold" onclick="rxPrint()">Imprimer</button>
     </div>
   </div>
 
-  <div class="port-tabs noprint" style="display:flex;gap:10px;margin:18px 0">
-    <button class="port-btn on" id="reer-sub-btn-calc" onclick="showReerSub('calc',this)">Calculateur REER</button>
-    <button class="port-btn" id="reer-sub-btn-verdict" onclick="showReerSub('verdict',this)">REER ou CELI ?</button>
+  <div class="rx-modes" role="tablist" aria-label="Type de simulation">
+    <button type="button" role="tab" id="rx-m-cot" class="on" aria-selected="true" onclick="rxMode('cot')"><b>Cotiser</b><span>Économies et coût net</span></button>
+    <button type="button" role="tab" id="rx-m-ret" aria-selected="false" onclick="rxMode('ret')"><b>Retirer</b><span>REER et FERR</span></button>
   </div>
 
-  <div id="reer-sub-calc">
-  <div class="g2">
-    <div>
-      <div class="card">
-        <div class="ch nv">Paramètres REER</div>
-        <div class="cb">
-          <div class="field">
-            <label>Cotisation par période ($)</label>
-            <input type="number" id="r-cot-input" value="1000" min="0" oninput="updateFreqEquiv('r');calcReer()" style="margin-bottom:4px">
-            <input type="hidden" id="r-freq-val" value="12">
-            <div class="freq-group"><button type="button" class="freq-btn" data-freq-group="r" onclick="setFreq('r',1,this)">Annuel</button><button type="button" class="freq-btn on" data-freq-group="r" onclick="setFreq('r',12,this)">Mensuel</button><button type="button" class="freq-btn" data-freq-group="r" onclick="setFreq('r',26,this)">Aux 2 sem.</button><button type="button" class="freq-btn" data-freq-group="r" onclick="setFreq('r',52,this)">Hebdo</button></div>
-            <div class="freq-equiv" id="r-freq-equiv">= 14 004 $ / an</div>
-          </div>
-          <div class="field"><label>Rendement annuel (%)</label><input type="number" id="r-rend" value="6" min="0" max="20" step=".5" oninput="calcReer()"></div>
-          <div class="field"><label>Solde REER actuel ($)</label><input type="number" id="r-sol" value="0" min="0" oninput="calcReer()"></div>
-          <div class="field"><label>Droits inutilisés ($)</label><input type="number" id="r-dro" value="0" min="0" oninput="calcReer()"></div>
-          <div class="field"><label>RPDB employeur ($)</label><input type="number" id="r-rpd" value="0" min="0" oninput="calcReer()"></div>
-        </div>
-      </div>
-      <div class="card" id="rr-conjoint-params-card" style="display:none">
-        <div class="ch gd">Paramètres REER — conjoint(e)</div>
-        <div class="cb">
-          <div class="field">
-          <label>Cotisation REER conjoint(e) par période ($)</label>
-          <input type="number" id="r-cot2-input" value="825" min="0" oninput="updateFreqEquiv('r-cot2');calcReer()" style="margin-bottom:4px">
-          <input type="hidden" id="r-cot2-freq-val" value="12">
-          <div class="freq-group"><button type="button" class="freq-btn" data-freq-group="r-cot2" onclick="setFreq('r-cot2',1,this)">Annuel</button><button type="button" class="freq-btn on" data-freq-group="r-cot2" onclick="setFreq('r-cot2',12,this)">Mensuel</button><button type="button" class="freq-btn" data-freq-group="r-cot2" onclick="setFreq('r-cot2',26,this)">Aux 2 sem.</button><button type="button" class="freq-btn" data-freq-group="r-cot2" onclick="setFreq('r-cot2',52,this)">Hebdo</button></div>
-          <div class="freq-equiv" id="r-cot2-freq-equiv">= 9 900 $ / an</div>
-        </div>
-          <div id="conj-res"></div>
-        </div>
-      </div>
-    </div>
-    <div>
-      <div class="card">
-        <div class="ch nv">Résultats fiscaux</div>
-        <div class="cb" id="r-res"></div>
-      </div>
-      <div class="card">
-        <div class="ch bl">Projection retraite</div>
-        <div class="cb" id="r-proj"></div>
-      </div>
-    </div>
-  </div>
-  <div class="card">
-    <div class="ch gd">Impact fiscal complet — par tranche de 5 000 $ cotisée</div>
-    <div class="cb">
-      <div id="imp-kpi-zone"></div>
-      <div class="chart-wrap"><svg id="imp-svg" height="220" style="min-width:500px"></svg></div>
-      <div id="imp-legend-zone"></div>
-      <div class="note" id="imp-note"></div>
-      <div id="imp-opportunity-zone"></div>
-      <div style="margin-top:22px">
-        <div style="font-size:12px;font-weight:700;color:var(--ink);margin-bottom:8px">Détail par palier de cotisation</div>
-        <div id="imp-table-zone"></div>
-      </div>
-    </div>
-  </div>
+  <div class="rx-year">
+    <label for="rx-an">Déclaration de</label>
+    <select id="rx-an" onchange="rxAnTouch=true;calcReer()"><option value="2026">2026</option><option value="2027">2027</option></select>
+    <span id="rx-an-note"></span>
   </div>
 
-  <div id="reer-sub-verdict" style="display:none">
-  <div class="card">
-    <div class="ch nv">REER ou CELI ? — Comparaison adaptée au profil</div>
-    <div class="cb">
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:0 16px;margin-bottom:6px">
-        <div class="field">
-          <label>Cotisation REER annuelle utilisée ($)</label>
-          <input type="number" id="rr-cot-verdict" min="0" oninput="setCotFromVerdict(this)">
+  <div class="rx-layout">
+    <div class="rx-in">
+      <details class="rx-step" open><summary><i>1</i><span><b>Situation</b><small id="rx-s1"></small></span></summary><div class="rx-b">
+        <div class="field"><label>Situation familiale</label><div class="freq-group">
+          <button type="button" class="freq-btn on" id="rr-sit-seul" onclick="setSituationReer('seul')">Sans conjoint</button>
+          <button type="button" class="freq-btn" id="rr-sit-couple" onclick="setSituationReer('couple')">En couple</button></div></div>
+        <div class="rx-g">
+          <div class="field"><label for="rr-age">Âge</label><input type="number" id="rr-age" value="35" min="18" max="95" oninput="calcReer()"></div>
+          <div class="field"><label for="rr-enf">Enfants à charge</label><input type="number" id="rr-enf" value="0" min="0" max="10" oninput="updateEnfantsAges();calcReer()"></div>
+          <div class="field"><label for="rx-log">Logement</label><select id="rx-log" onchange="calcReer()"><option value="1">Propriétaire ou locataire</option><option value="0">HLM, hébergé ou sans bail</option></select></div>
+          <div class="field" id="rx-seul-f"><label for="rx-seul">Vit seul toute l'année ?</label><select id="rx-seul" onchange="calcReer()"><option value="0">Non</option><option value="1">Oui</option></select></div>
+          <div class="field" id="rx-garde-f"><label for="rx-garde">Garde des enfants</label><select id="rx-garde" onchange="calcReer()"><option value="1">Complète</option><option value="0.5">Partagée</option></select></div>
         </div>
-        <div class="field">
-          <label>Revenu net imposable estimé à la retraite ($/an)</label>
-          <input type="number" id="rr-fut-rev" min="0" oninput="rrFutRevManual=true;calcReer()">
+        <div id="rr-enfants-ages" class="rx-ages"></div>
+      </div></details>
+
+      <details class="rx-step" open><summary><i>2</i><span><b>Revenus</b><small id="rx-s2"></small></span></summary><div class="rx-b">
+        <div class="rx-g">
+          <div class="field"><label for="rr-rev">Salaire brut annuel ($)</label><input type="number" id="rr-rev" value="75000" min="0" oninput="calcReer()"></div>
+          <div class="field"><label for="rx-aut">Autres revenus imposables ($)</label><input type="number" id="rx-aut" value="0" min="0" oninput="calcReer()"></div>
+          <div class="field rx-65"><label for="rx-psv">PSV reçue par année ($)</label><input type="number" id="rx-psv" value="0" min="0" oninput="calcReer()"></div>
         </div>
-      </div>
-      <div class="freq-equiv" id="rr-fut-rev-note" style="margin-bottom:14px"></div>
-      <a href="#" onclick="rrFutRevManual=false;calcReer();return false;" style="font-size:11px;color:var(--gold-br);text-decoration:underline">↺ Revenir à l'estimation automatique du revenu de retraite</a>
-      <div id="r-verdict" style="margin-top:14px"></div>
+        <p class="rx-h">Autres revenus : RRQ, pension, loyers nets, intérêts, assurance-emploi.</p>
+        <details class="rx-plus"><summary>Travail autonome, placements et RAP</summary><div class="rx-g">
+          <div class="field"><label for="rx-sa">Travail autonome, net ($)</label><input type="number" id="rx-sa" value="0" min="0" oninput="calcReer()"></div>
+          <div class="field"><label for="rx-gc">Gains en capital ($)</label><input type="number" id="rx-gc" value="0" min="0" oninput="calcReer()"></div>
+          <div class="field"><label for="rx-dd">Dividendes déterminés ($)</label><input type="number" id="rx-dd" value="0" min="0" oninput="calcReer()"></div>
+          <div class="field"><label for="rx-ds">Dividendes ordinaires ($)</label><input type="number" id="rx-ds" value="0" min="0" oninput="calcReer()"></div>
+          <div class="field rx-cot"><label for="rx-rap">Remboursement RAP exigé ($)</label><input type="number" id="rx-rap" value="0" min="0" oninput="calcReer()"></div>
+        </div><p class="rx-h">Montants reçus, avant majoration des dividendes. Gain en capital complet, pas seulement la moitié.</p></details>
+      </div></details>
+
+      <details class="rx-step" id="rr-conjoint-col" open style="display:none"><summary><i class="g">+</i><span><b>Conjoint(e)</b><small id="rx-s3"></small></span></summary><div class="rx-b">
+        <div class="rx-g">
+          <div class="field"><label for="rx-age2">Âge</label><input type="number" id="rx-age2" value="35" min="18" max="95" oninput="calcReer()"></div>
+          <div class="field"><label for="rr-rev2">Salaire brut annuel ($)</label><input type="number" id="rr-rev2" value="0" min="0" oninput="calcReer()"></div>
+          <div class="field"><label for="rx-aut2">Autres revenus imposables ($)</label><input type="number" id="rx-aut2" value="0" min="0" oninput="calcReer()"></div>
+          <div class="field rx-652"><label for="rx-psv2">PSV reçue par année ($)</label><input type="number" id="rx-psv2" value="0" min="0" oninput="calcReer()"></div>
+          <div class="field rx-cot"><label for="r-cot2-input">Cotisation REER annuelle ($)</label><input type="number" id="r-cot2-input" value="0" min="0" oninput="calcReer()"></div>
+          <div class="field rx-cot"><label for="r-dro2">Maximum déductible ($)</label><input type="number" id="r-dro2" min="0" placeholder="Avis de cotisation" oninput="calcReer()"></div>
+        </div><input type="hidden" id="r-cot2-freq-val" value="1">
+        <p class="rx-h rx-cot" id="rx-d2"></p>
+        <details class="rx-plus"><summary>Travail autonome, placements et RAP</summary><div class="rx-g">
+          <div class="field"><label for="rx-sa2">Travail autonome, net ($)</label><input type="number" id="rx-sa2" value="0" min="0" oninput="calcReer()"></div>
+          <div class="field"><label for="rx-gc2">Gains en capital ($)</label><input type="number" id="rx-gc2" value="0" min="0" oninput="calcReer()"></div>
+          <div class="field"><label for="rx-dd2">Dividendes déterminés ($)</label><input type="number" id="rx-dd2" value="0" min="0" oninput="calcReer()"></div>
+          <div class="field"><label for="rx-ds2">Dividendes ordinaires ($)</label><input type="number" id="rx-ds2" value="0" min="0" oninput="calcReer()"></div>
+          <div class="field rx-cot"><label for="rx-rap2">Remboursement RAP exigé ($)</label><input type="number" id="rx-rap2" value="0" min="0" oninput="calcReer()"></div>
+        </div><p class="rx-h">Montants reçus, avant majoration des dividendes. Gain en capital complet, pas seulement la moitié.</p></details>
+      </div></details>
+
+      <details class="rx-step rx-cot" open><summary><i>3</i><span><b>Cotisation REER</b><small id="rx-s4"></small></span></summary><div class="rx-b">
+        <div class="field"><label for="r-cot-input">Montant versé ($)</label><input type="number" id="r-cot-input" value="10000" min="0" oninput="calcReer()"><input type="hidden" id="r-freq-val" value="1">
+          <div class="freq-group"><button type="button" class="freq-btn on" data-freq-group="r" onclick="rxFreq(1,this)">Par année</button><button type="button" class="freq-btn" data-freq-group="r" onclick="rxFreq(12,this)">Par mois</button><button type="button" class="freq-btn" data-freq-group="r" onclick="rxFreq(26,this)">Aux 2 sem.</button><button type="button" class="freq-btn" data-freq-group="r" onclick="rxFreq(52,this)">Par sem.</button></div>
+          <p class="rx-h" id="r-freq-equiv"></p></div>
+        <div class="rx-g">
+          <div class="field"><label for="r-dro">Maximum déductible ($)</label><input type="number" id="r-dro" min="0" placeholder="Avis de cotisation" oninput="calcReer()"></div>
+          <div class="field"><label for="rx-ftq">Dont FTQ ou Fondaction ($)</label><input type="number" id="rx-ftq" value="0" min="0" oninput="calcReer()"></div>
+        </div>
+        <p class="rx-h" id="rx-d1"></p>
+      </div></details>
+
+      <details class="rx-step"><summary><i class="g">+</i><span><b>Situations particulières</b><small id="rx-s6"></small></span></summary><div class="rx-b">
+        <div class="rx-g">
+          <div class="field rx-enf"><label for="rx-fg">Garde non subventionnée, camps ($)</label><input type="number" id="rx-fg" value="0" min="0" oninput="calcReer()"></div>
+          <div class="field rx-enf"><label for="rx-cpe">CPE, garde subventionnée ($)</label><input type="number" id="rx-cpe" value="0" min="0" oninput="calcReer()"></div>
+          <div class="field"><label for="rx-med">Frais médicaux du ménage ($)</label><input type="number" id="rx-med" value="0" min="0" oninput="calcReer()"></div>
+          <div class="field"><label for="rx-ramq">Assurance médicaments</label><select id="rx-ramq" onchange="calcReer()"><option value="0">Régime privé</option><option value="1">RAMQ</option></select></div>
+          <div class="field rx-cot"><label for="rx-crcd">CRCD, fonds Desjardins ($)</label><input type="number" id="rx-crcd" value="0" min="0" max="5000" oninput="calcReer()"></div>
+        </div>
+        <p class="rx-h">Montants payés dans l'année pour tout le ménage, non remboursés.</p>
+      </div></details>
+
+      <details class="rx-step rx-ret" open><summary><i>3</i><span><b>Retrait</b><small id="rx-s5"></small></span></summary><div class="rx-b">
+        <div class="rx-g">
+          <div class="field"><label for="rx-w">Montant brut retiré ($)</label><input type="number" id="rx-w" value="10000" min="0" oninput="calcReer()"></div>
+          <div class="field"><label for="rx-wmin">Dont minimum du FERR ($)</label><input type="number" id="rx-wmin" value="0" min="0" oninput="calcReer()"></div>
+          <div class="field rx-srgf"><label for="rx-srg">SRG reçu par année ($)</label><input type="number" id="rx-srg" value="0" min="0" oninput="calcReer()"></div>
+        </div>
+        <p class="rx-h">N'incluez pas ce retrait dans les autres revenus. Le minimum du FERR n'a pas de retenue à la source, mais il est imposable.</p>
+      </div></details>
+    </div>
+
+    <div class="rx-out" id="rx-out">
+      <div id="rx-card" aria-live="polite"></div>
+      <div class="rx-box rx-slide"><div class="rx-slh"><label for="rx-range" id="rx-range-l">Essayer un autre montant</label><b id="rx-range-v"></b></div>
+        <div class="rx-slr"><button type="button" aria-label="Diminuer de 500 $" onclick="rxPas(-500)">−</button><input type="range" id="rx-range" min="0" max="30000" step="100" oninput="rxRange(this.value)"><button type="button" aria-label="Augmenter de 500 $" onclick="rxPas(500)">+</button></div>
+        <p class="rx-h" id="rx-next"></p></div>
+      <div class="rx-row"><button type="button" class="rt-chip" onclick="rxGarder()">Garder ce scénario</button><span class="rx-h">Pour comparer jusqu'à 4 montants côte à côte.</span></div>
+      <div id="rx-scen"></div>
+
+      <details class="rx-acc" open><summary>D'où vient le résultat<small>Avant, après, écart</small></summary><div class="rx-b" id="rx-det"></div></details>
+      <details class="rx-acc" open><summary id="rx-ch-t">Combien cotiser ?<small>Selon le montant versé</small></summary><div class="rx-b">
+        <div class="rx-tabs"><button type="button" class="on" id="rx-c-d" onclick="rxChart('d')">En dollars</button><button type="button" id="rx-c-t" onclick="rxChart('t')">Par tranche (%)</button></div>
+        <div class="rx-leg" id="rx-leg"></div>
+        <div class="rx-plot"><svg id="rx-svg" role="img"></svg><div class="rx-tip" id="rx-tip"></div></div>
+        <div id="rx-tab"></div>
+      </div></details>
+      <details class="rx-acc rx-cot"><summary>Partir d'un budget<small>Ce que le client peut vraiment débourser</small></summary><div class="rx-b">
+        <div class="field"><label for="rx-bud">Coût net voulu ($)</label><input type="number" id="rx-bud" value="5000" min="0" oninput="calcReer()"></div><div id="rx-bud-r"></div></div></details>
+      <details class="rx-acc rx-cot rx-duo"><summary>Qui devrait cotiser ?<small>Répartition dans le couple</small></summary><div class="rx-b" id="rx-qui"></div></details>
+      <details class="rx-acc rx-cot"><summary>Déduire maintenant ou plus tard ?<small>Si le revenu doit changer</small></summary><div class="rx-b">
+        <div class="field"><label for="rx-fut">Salaire prévu l'année de la déduction ($)</label><input type="number" id="rx-fut" min="0" placeholder="Ex. 95000" oninput="calcReer()"></div><div id="rx-fut-r"></div></div></details>
+      <details class="rx-acc rx-cot"><summary>REER ou CELI ?<small>Montants nets à la retraite</small></summary><div class="rx-b">
+        <div class="rx-g">
+          <div class="field"><label for="rr-ret">Âge de retraite</label><input type="number" id="rr-ret" value="65" min="50" max="75" oninput="calcReer()"></div>
+          <div class="field"><label for="r-rend">Rendement annuel (%)</label><input type="number" id="r-rend" value="5" min="0" max="20" step=".5" oninput="calcReer()"></div>
+          <div class="field"><label for="r-sol">Solde REER actuel ($)</label><input type="number" id="r-sol" value="0" min="0" oninput="calcReer()"></div>
+          <div class="field"><label for="rr-fut-rev">Revenu à la retraite ($)</label><input type="number" id="rr-fut-rev" min="0" oninput="rrFutRevManual=true;calcReer()"></div>
+        </div>
+        <p class="rx-h" id="rr-fut-rev-note"></p>
+        <div id="r-verdict"></div></div></details>
+      <details class="rx-acc"><summary>Hypothèses et limites</summary><div class="rx-b" id="rx-hyp"></div></details>
     </div>
   </div>
-  </div>
+  <div id="reer-print" style="display:none"></div>
 </div>
 
 <!-- ═══════ REEE ═══════ -->
@@ -3458,752 +3545,373 @@ function drawNetWorth() {
   if(_pr && _pr.classList.contains("on")){ if(typeof rtRecalc==='function') rtRecalc(); }
 }
 
-// ══ REER ══
-// Bascule Célibataire / En couple — affiche ou masque les champs du conjoint(e)
-// Génère dynamiquement un champ d'âge par enfant (utilisé pour un calcul ACE précis :
-// montant de base différent selon que l'enfant a moins de 6 ans ou 6-17 ans).
+// ══ REER : moteur ménage (impôt + aides) ══
+// Sources : Finances Québec « Paramètres du régime d'imposition 2027 » (déc. 2026), indexation ARC 2026 et 2027,
+// Revenu Québec (RRQ, RQAP). Chaque année de déclaration a son barème. À ajouter ici chaque décembre.
+const RX_P = {
+  2026: { fed:[58523,117045,181440,258482], qc:[54345,108680,132245], bpa:16452, bpaMin:14829, emp:1501, ageF:9208, ageFs:46432,
+    bpq:18952, ageQ:3986, seulQ:2172, retQ:3541, seuilQ:42955, trav:1450, mga:74600, mga2:85000, aeMax:68900, aeT:.0130, rqMax:103000,
+    psvS:95323, reer:33810,
+    act2:16714, divO:.0342, fss:[18500,64355], gP7:12525, gP14:6305, gS:[25305,44620,46270,47935,49565,51225,122290],
+    medF:2890, medRF:[1534,4478,33960], medRQ:[1496,3825,28915], ramqE:[20290,32885,37190,41165], ramqM:777.5,
+    pat:{seul:[2400,1207.33,12808],couple_sans:[3600,1882.45,19828],monoparental:[2400,3122.40,12808],couple_avec:[3600,4057,19828]} },
+  2027: { fed:[60044,120088,186157,265203], qc:[56055,112105,136410], bpa:16879, bpaMin:15214, emp:1540, ageF:9448, ageFs:47639,
+    bpq:19549, ageQ:4112, seulQ:2240, retQ:3653, seuilQ:44310, trav:1495, mga:76700, mga2:87400, aeMax:70800, aeT:.0129, rqMax:106000,
+    psvS:97801, reer:35390,
+    act2:17148, divO:.0269, fss:[19085,66380], gP7:12920, gP14:6505, gS:[26100,46025,47730,49445,51125,52840,126140],
+    medF:2966, medRF:[1574,4595,34843], medRQ:[1543,3945,29825], ramqE:[20695,33545,37935,41990], ramqM:789,
+    pat:{seul:[2400,1244.91,13132],couple_sans:[3600,1941.14,20334],monoparental:[2400,3219.60,13132],couple_avec:[3600,4183.50,20334]} }
+};
+// Aides versées de juillet 2027 à juin 2028, calculées sur le revenu de 2026. Celles de 2028-2029 (revenu de 2027) ne sont
+// pas publiées : on garde les mêmes montants.
+const RX_A = { ace6:8369, ace17:7062, aceS1:39231, aceS2:85001, aceT1:[0,.07,.135,.19,.23], aceT2:[0,.032,.057,.08,.095],
+  af:3165, afMin:1259, afMono:1111, afMonoMin:444, afSc:62169, afSm:45328,
+  sTvq:374, sSeul:177, sLogC:935, sLogS:769, sLogE:163, sS:44555,
+  epA:457, epE:240, epSup:240, epSupS:11865, epS:47639 };
+// Allocation canadienne pour les travailleurs, Québec : derniers paramètres publiés (2025, CFFP)
+const ACT_PARAMS = {
+  seul:         {exclus:2400, taux:.373, max:3812, seuilRed:14170},
+  couple_sans:  {exclus:3600, taux:.373, max:5943, seuilRed:21787},
+  monoparental: {exclus:2400, taux:.20,  max:2044, seuilRed:14342},
+  couple_avec:  {exclus:3600, taux:.239, max:3808, seuilRed:22008},
+};
+// PSV : récupération, revenu de 2027 (source : ARC). Utilisé aussi par Planification retraite.
+const PSV_SEUIL=FISCAL.psv_seuil_recup, PSV_TAUX=FISCAL.psv_taux_recup;
+
+const rxPos = x => Math.max(0, x);
+function rxBar(r, seuils, taux) { let t = 0, bas = 0; for (let i = 0; i < taux.length; i++) { const h = seuils[i] || Infinity; if (r <= bas) break; t += (Math.min(r, h) - bas) * taux[i]; bas = h; } return t; }
+
+// Calcule tout le ménage. m = {an, couple, seul, log, garde, ages:[...], fg, cpe, med, ramq,
+//   p:[{age, sal, sa, aut, psv, dd, ds, gc, ded, ftq, crcd, pens}]}
+//   sa : travail autonome net · dd/ds : dividendes déterminés/ordinaires reçus · gc : gain en capital · fg/cpe : frais de garde
+function rxMenage(m) {
+  const P = RX_P[m.an], A = RX_A, n = m.ages.length, mono = !m.couple && n > 0;
+  const cat = m.couple ? (n ? 'couple_avec' : 'couple_sans') : (n ? 'monoparental' : 'seul');
+  const q = m.p.map(x => {
+    const w = x.sal + x.sa, c1 = rxPos(Math.min(x.sal, P.mga) - 3500), a1 = rxPos(Math.min(w, P.mga) - 3500) - c1;
+    const c2 = rxPos(Math.min(x.sal, P.mga2) - P.mga), a2 = rxPos(Math.min(w, P.mga2) - P.mga) - c2;
+    const rq = Math.min(x.sal, P.rqMax), rqa = Math.min(w, P.rqMax) - rq;
+    // Déductions : cotisations supplémentaires au RRQ et, pour l'autonome, la part de l'employeur (RRQ et RQAP)
+    const coti = c1 * .01 + c2 * .04 + a1 * (.053 + .02) + a2 * .08 + rqa * .00334;
+    const maj = x.dd * 1.38 + x.ds * 1.15;
+    return { x, w, maj, brut: rxPos(w + x.aut + x.psv + maj + x.gc / 2 - coti - x.ded),
+      cf: (c1 + a1) * .053 + Math.min(x.sal, P.aeMax) * P.aeT + (rq + rqa) * .0043 + Math.min(x.sal, P.emp) };
+  });
+  const W = q.reduce((s, a) => s + a.w, 0), bas = q.length > 1 && q[1].brut < q[0].brut ? 1 : 0;
+  // Frais de garde, fédéral : déduits par le conjoint au revenu net le plus bas, max. 2/3 de son revenu de travail
+  const fgF = n ? Math.min(m.fg + m.cpe, m.ages.reduce((s, a) => s + (a < 7 ? 8000 : a <= 16 ? 5000 : 0), 0), q[bas].w * 2 / 3) : 0;
+  q.forEach((a, i) => {
+    const f = rxPos(a.brut - (i === bas ? fgF : 0));
+    a.recup = Math.min(a.x.psv, .15 * rxPos(f - P.psvS)); a.net = f - a.recup;
+    a.netQ = rxPos(a.brut - a.recup - Math.min(.06 * a.w, P.trav));
+  });
+  const famF = q.reduce((s, a) => s + a.net, 0), famQ = q.reduce((s, a) => s + a.netQ, 0);
+  const haut = q.length > 1 && q[1].net > q[0].net ? 1 : 0;
+  // Québec : âge, retraite et personne vivant seule, réduits selon le revenu familial
+  const mq = q.map(a => (a.x.age >= 65 ? P.ageQ : 0) + Math.min(P.retQ, a.x.pens)), mq0 = !m.couple && (m.seul || mono) ? P.seulQ : 0;
+  const mqT = mq.reduce((s, a) => s + a, 0) + mq0, mqK = mqT > 0 ? rxPos(mqT - .1875 * rxPos(famQ - P.seuilQ)) / mqT : 0;
+  const medQ = rxPos(m.med - .03 * famQ), hautQ = q.length > 1 && q[1].netQ > q[0].netQ ? 1 : 0;
+  q.forEach((a, i) => {
+    const bpa = P.bpa - (P.bpa - P.bpaMin) * Math.min(1, rxPos(a.net - P.fed[2]) / (P.fed[3] - P.fed[2]));
+    let cr = bpa + a.cf;
+    if (a.x.age >= 65) cr += rxPos(P.ageF - .15 * rxPos(a.net - P.ageFs)) + Math.min(2000, a.x.pens);
+    if (mono) cr += P.bpa;
+    if (m.couple && i === haut) cr += rxPos(P.bpa - q[1 - i].net);
+    a.medF = rxPos(m.med - Math.min(.03 * a.net, P.medF));
+    a.av = rxBar(a.net, P.fed, [.14, .205, .26, .29, .33]) - .14 * cr - .150198 * a.x.dd * 1.38 - .090301 * a.x.ds * 1.15;
+    a.qR = rxBar(a.netQ, P.qc, [.14, .19, .24, .2575]) - .14 * (P.bpq + (mq[i] + (i ? 0 : mq0)) * mqK) - (i === hautQ ? .20 * medQ : 0);
+  });
+  // Frais médicaux, fédéral : réclamés par le conjoint pour qui le crédit vaut le plus
+  const vm = q.map(a => Math.min(.14 * a.medF, rxPos(a.av))), md = q.length > 1 && vm[1] > vm[0] ? 1 : 0;
+  q.forEach((a, i) => { const base = rxPos(a.av - (i === md ? .14 * a.medF : 0)); a.ftqF = Math.min(.15 * Math.min(5000, a.x.ftq), base); a.fed = base * .835; });
+  if (m.couple) { const b = 1 - haut; if (q[b].qR < 0) { q[haut].qR += q[b].qR; q[b].qR = 0; } else if (q[haut].qR < 0) { q[b].qR += q[haut].qR; q[haut].qR = 0; } }
+  q.forEach(a => { a.qc = rxPos(rxPos(a.qR) - .117 * a.x.dd * 1.38 - P.divO * a.x.ds * 1.15); a.ftqQ = Math.min(.15 * Math.min(5000, a.x.ftq), a.qc); });
+  const reste = q.reduce((s, a) => s + a.qc - a.ftqQ, 0), crcd = Math.min(.25 * Math.min(5000, q[0].x.crcd), reste);
+  // Cotisation au FSS : 1 % des revenus autres que le salaire et la PSV. La déduction REER ne la réduit pas.
+  const fss = q.reduce((s, a) => { const r = a.x.sa + a.x.aut + a.x.dd + a.x.ds + a.x.gc / 2; return s + Math.min(1000, Math.min(150, .01 * rxPos(r - P.fss[0])) + .01 * rxPos(r - P.fss[1])); }, 0);
+  // Prime RAMQ, seulement pour les adultes sans régime privé
+  const rE = rxPos(famQ - P.ramqE[Math.min(3, (m.couple ? 1 : 0) + Math.min(2, n))]), rT = m.couple ? [.0393, .0589] : [.0784, .1176];
+  const ramq = m.ramq ? q.length * Math.min(P.ramqM, rT[0] * Math.min(5000, rE) + rT[1] * rxPos(rE - 5000)) : 0;
+  // Crédits remboursables : frais de garde (Québec, moins de 14 ans, hors places subventionnées) et frais médicaux
+  const gT = [.78, .75, .74, .73, .72, .71, .70, .67][P.gS.filter(s => famQ > s).length];
+  const garde = n ? gT * Math.min(m.fg, m.ages.reduce((s, a) => s + (a < 7 ? P.gP7 : a < 14 ? P.gP14 : 0), 0)) : 0;
+  const mr = (p, el, fam) => W >= p[1] ? rxPos(Math.min(p[0], .25 * el) - .05 * rxPos(fam - p[2])) : 0;
+  const medR = mr(P.medRF, q[md].medF, famF) + mr(P.medRQ, medQ, famQ);
+  // Prime au travail et ACT : le revenu de travail ne change pas avec le REER, seul le revenu net baisse
+  const [ex, mx, sr] = P.pat[cat], pat = rxPos(mx * rxPos(Math.min(W, sr) - ex) / (sr - ex) - .10 * rxPos(famQ - sr));
+  const c = ACT_PARAMS[cat], sec = m.couple ? Math.min(q[0].w, q[1].w, P.act2) : 0;
+  const act = rxPos(Math.min(c.max, c.taux * rxPos(W - c.exclus)) - .20 * rxPos(famF - sec - c.seuilRed));
+  const k = Math.min(4, n);
+  const ace = n ? m.garde * rxPos(m.ages.reduce((s, a) => s + (a < 6 ? A.ace6 : A.ace17), 0) - A.aceT1[k] * rxPos(Math.min(famF, A.aceS2) - A.aceS1) - A.aceT2[k] * rxPos(famF - A.aceS2)) : 0;
+  const af = n ? m.garde * Math.max(n * A.afMin + (mono ? A.afMonoMin : 0), n * A.af + (mono ? A.afMono : 0) - .04 * rxPos(famQ - (mono ? A.afSm : A.afSc))) : 0;
+  const tvq = A.sTvq * (m.couple ? 2 : 1) + (!m.couple && (m.seul || mono) ? A.sSeul : 0);
+  const sol = rxPos(tvq + (m.log ? (m.couple ? A.sLogC : A.sLogS) + n * A.sLogE : 0) - (m.log ? .06 : .03) * rxPos(famQ - A.sS));
+  const ep = rxPos((m.couple || mono ? 2 : 1) * A.epA + (mono ? n - 1 : n) * A.epE + (mono ? A.epSup : m.couple ? 0 : Math.min(A.epSup, .02 * rxPos(famF - A.epSupS))) - .05 * rxPos(famF - A.epS));
+  const S = f => q.reduce((s, a) => s + a[f], 0);
+  return { q, famF, famQ, pat, act, ace, af, sol, ep, ramq, fss, garde, medR, crcd, fgF,
+    impot: S('fed') + S('qc') + S('recup') - S('ftqF') - S('ftqQ') - crcd - pat - act + ramq + fss - garde - medR, aides: ace + af + sol + ep };
+}
+
+// ── État de l'écran ──
+let rxCouple = false, rxM = 'cot', rxCh = 'd', rxAnTouch = false, rxScen = [], rxDraw = null, rrFutRevManual = false;
+const rxAuj = () => { const d = new Date(); return { an: d.getFullYear(), debut: d.getMonth() < 2 || (d.getMonth() === 2 && d.getDate() === 1) }; };
+const F0 = n => fmt(Math.round(n));
+const rxPct = n => (n * 100).toFixed(1).replace('.', ',') + ' %';
+const rxEc = n => (n > 0.5 ? '+' : n < -0.5 ? '−' : '') + F0(Math.abs(n));
+
 function updateEnfantsAges(){
-  const n = Math.max(0, Math.min(10, g('rr-enf')));
-  const zone = document.getElementById('rr-enfants-ages');
-  if(!zone) return;
-  const existants = zone.querySelectorAll('input');
-  const anciennesValeurs = Array.from(existants).map(el=>el.value);
-  let html = '';
-  for(let i=0;i<n;i++){
-    const val = anciennesValeurs[i] !== undefined ? anciennesValeurs[i] : 10;
-    html += `<div style="display:flex;flex-direction:column;gap:2px">
-      <label style="font-size:9.5px;color:var(--gry)">Âge enfant ${i+1}</label>
-      <input type="number" class="rr-enf-age" value="${val}" min="0" max="17" style="width:70px" oninput="calcReer()">
-    </div>`;
-  }
-  zone.innerHTML = html;
+  const n = Math.max(0, Math.min(10, Math.floor(g('rr-enf')))), zone = $('rr-enfants-ages'); if (!zone) return;
+  const v = Array.from(zone.querySelectorAll('input')).map(e => e.value);
+  if (v.length === n) return;
+  zone.innerHTML = Array.from({ length: n }, (_, i) => `<div class="field"><label>Âge enfant ${i + 1}</label><input type="number" class="rr-enf-age" value="${v[i] !== undefined ? v[i] : 8}" min="0" max="17" oninput="calcReer()"></div>`).join('');
 }
-
-// Retourne le tableau des âges saisis pour chaque enfant (aligné sur le nombre d'enfants actuel)
-function getEnfantsAges(){
-  const n = g('rr-enf');
-  const inputs = document.querySelectorAll('#rr-enfants-ages .rr-enf-age');
-  const ages = Array.from(inputs).map(el=>Number(el.value)||10);
-  while(ages.length < n) ages.push(10); // valeur par défaut si pas encore généré
-  return ages.slice(0, n);
-}
-
 function setSituationReer(sit){
-  const isCouple = sit==='couple';
-  const btnSeul=document.getElementById('rr-sit-seul'), btnCouple=document.getElementById('rr-sit-couple');
-  if(btnSeul) btnSeul.classList.toggle('on', !isCouple);
-  if(btnCouple) btnCouple.classList.toggle('on', isCouple);
-  const col=document.getElementById('rr-conjoint-col'), card=document.getElementById('rr-conjoint-params-card');
-  if(col) col.style.display = isCouple ? '' : 'none';
-  if(card) card.style.display = isCouple ? '' : 'none';
-  if(!isCouple){
-    const rev2=document.getElementById('rr-rev2'), cot2=document.getElementById('r-cot2-input');
-    if(rev2) rev2.value = 0;
-    if(cot2) cot2.value = 0;
-  }
+  rxCouple = sit === 'couple';
+  $('rr-sit-seul').classList.toggle('on', !rxCouple); $('rr-sit-couple').classList.toggle('on', rxCouple);
   calcReer();
 }
-
-function showReerSub(which, btn){
-  document.getElementById('reer-sub-calc').style.display = which==='calc' ? '' : 'none';
-  document.getElementById('reer-sub-verdict').style.display = which==='verdict' ? '' : 'none';
-  document.getElementById('reer-sub-btn-calc').classList.toggle('on', which==='calc');
-  document.getElementById('reer-sub-btn-verdict').classList.toggle('on', which==='verdict');
-  if(which==='calc') calcReer(); // redessine le graphique avec la bonne largeur
+function rxFreq(f, el){ const an = getAnnualCot('r'); document.querySelectorAll('[data-freq-group="r"]').forEach(b => b.classList.remove('on')); el.classList.add('on'); $('r-freq-val').value = f; $('r-cot-input').value = Math.round(an / f * 100) / 100; calcReer(); }
+function rxMode(m){
+  rxM = m; $('pane-reer').dataset.mode = m;
+  ['cot', 'ret'].forEach(k => { $('rx-m-' + k).classList.toggle('on', k === m); $('rx-m-' + k).setAttribute('aria-selected', k === m); });
+  rxAnTouch = false; rxScen = []; calcReer();
+}
+function rxMontant(v){ v = Math.max(0, Math.round(v)); if (rxM === 'ret') $('rx-w').value = v; else { $('r-freq-val').value = 1; document.querySelectorAll('[data-freq-group="r"]').forEach((b, i) => b.classList.toggle('on', i === 0)); $('r-cot-input').value = v; } calcReer(); }
+function rxRange(v){ rxMontant(+v); }
+function rxPas(d){ rxMontant((rxM === 'ret' ? g('rx-w') : getAnnualCot('r')) + d); }
+function rxChart(c){ rxCh = c; $('rx-c-d').classList.toggle('on', c === 'd'); $('rx-c-t').classList.toggle('on', c === 't'); calcReer(); }
+function rxSet(o){ Object.keys(o).forEach(k => { const e = $(k); if (e) { e.value = o[k]; e.dataset.touched = '1'; } }); }
+const RX_VIDE = { 'rx-sa': 0, 'rx-dd': 0, 'rx-ds': 0, 'rx-gc': 0, 'rx-rap': 0, 'rx-sa2': 0, 'rx-dd2': 0, 'rx-ds2': 0, 'rx-gc2': 0, 'rx-rap2': 0, 'rx-fg': 0, 'rx-cpe': 0, 'rx-med': 0, 'rx-ramq': 0, 'rx-crcd': 0, 'rr-age': 35, 'rr-enf': 0, 'rx-log': 1, 'rx-seul': 0, 'rx-garde': 1, 'rr-rev': 0, 'rx-aut': 0, 'rx-psv': 0, 'rx-age2': 35, 'rr-rev2': 0, 'rx-aut2': 0, 'rx-psv2': 0, 'r-cot2-input': 0, 'r-dro2': '', 'r-dro': '', 'rx-ftq': 0, 'r-cot-input': 0, 'r-freq-val': 1, 'rx-w': 0, 'rx-wmin': 0, 'rx-srg': 0, 'rx-fut': '', 'r-sol': 0 };
+function rxNouveau(){ rxScen = []; rrFutRevManual = false; rxAnTouch = false; rxSet(RX_VIDE); updateEnfantsAges(); setSituationReer('seul'); rxMontant(0); $('rr-rev').focus(); }
+function rxExemple(){
+  rxScen = []; rrFutRevManual = false;
+  rxSet(Object.assign({}, RX_VIDE, { 'rr-age': 38, 'rr-enf': 2, 'rr-rev': 78000, 'rx-age2': 36, 'rr-rev2': 46000, 'r-dro': 30000, 'r-dro2': 18000, 'rx-fut': 120000, 'r-cot-input': 10000, 'rx-w': 10000 }));
+  updateEnfantsAges(); document.querySelectorAll('.rr-enf-age').forEach((e, i) => e.value = [4, 8][i]); setSituationReer('couple'); rxMontant(10000);
 }
 
-// Édition du montant de cotisation directement depuis l'onglet "REER ou CELI ?" :
-// on force le groupe de fréquence 'r' en mode Annuel et on synchronise le champ du Calculateur.
-function setCotFromVerdict(inputEl){
-  document.getElementById('r-freq-val').value = 1;
-  document.querySelectorAll('[data-freq-group="r"]').forEach(b => b.classList.remove('on'));
-  const btnAnnuel = document.querySelector('[data-freq-group="r"][onclick*="1,this"]');
-  if(btnAnnuel) btnAnnuel.classList.add('on');
-  document.getElementById('r-cot-input').value = inputEl.value;
-  updateFreqEquiv('r');
-  calcReer();
+// ── Lecture du formulaire et calculs dérivés ──
+function rxLire(){
+  const a = rxAuj(), ages = Array.from(document.querySelectorAll('.rr-enf-age')).map(e => Number(e.value) || 0);
+  if (!rxAnTouch) { const d = rxM === 'cot' && a.debut ? a.an - 1 : a.an; $('rx-an').value = RX_P[d] ? d : 2027; }
+  const an = +$('rx-an').value;
+  const pers = (s, age, sal) => { const ag = g(age); return { age: ag, sal: g(sal), sa: g('rx-sa' + s), dd: g('rx-dd' + s), ds: g('rx-ds' + s), gc: g('rx-gc' + s), rap: rxM === 'cot' ? g('rx-rap' + s) : 0, crcd: 0, aut: g('rx-aut' + s) + (rxM === 'cot' ? g('rx-rap' + s) : 0), psv: ag >= 65 ? g('rx-psv' + s) : 0, ded: 0, ftq: 0, pens: ag >= 65 ? g('rx-aut' + s) : 0 }; };
+  const p = [pers('', 'rr-age', 'rr-rev')]; if (rxCouple) p.push(pers('2', 'rx-age2', 'rr-rev2'));
+  return { an, couple: rxCouple, seul: !rxCouple && $('rx-seul').value === '1', log: $('rx-log').value === '1', garde: Number($('rx-garde').value), ages, p, fg: g('rx-fg'), cpe: g('rx-cpe'), med: g('rx-med'), ramq: $('rx-ramq').value === '1' };
 }
+// Droits : l'avis de cotisation s'il est saisi, sinon 18 % du salaire
+// Rembourser le RAP n'utilise pas de droits et évite d'ajouter ce montant au revenu : même effet qu'une déduction
+function rxDroits(id, x, an){ const e = $(id), a = e.value !== '', d = a ? g(id) : Math.min((x.sal + x.sa) * .18, RX_P[an].reer); return { v: d + x.rap, d, avis: a, rap: x.rap }; }
+function rxAvec(m, d1, d2, f1, cr){ return rxMenage(Object.assign({}, m, { p: m.p.map((x, i) => Object.assign({}, x, { ded: i ? d2 : d1, ftq: i ? 0 : Math.min(f1 || 0, d1), crcd: i ? 0 : cr || 0 })) })); }
+function rxRetrait(m, w){ return rxMenage(Object.assign({}, m, { p: m.p.map((x, i) => i ? x : Object.assign({}, x, { aut: x.aut + w, pens: x.age >= 65 ? x.pens + w : x.pens })) })); }
+const rxRev = x => x.sal + x.sa + x.aut - x.rap + x.psv + x.dd + x.ds + x.gc;
+const rxGain = (b, a) => ({ imp: b.impot - a.impot, aid: a.aides - b.aides, tot: b.impot - a.impot + a.aides - b.aides });
 
 function calcReer(){
-  const rev=g('rr-rev'), age=g('rr-age'), ret=g('rr-ret'), enf=g('rr-enf'), rev2=g('rr-rev2');
-  const tm=marg(rev);
-  const yrs=Math.max(1,ret-age);
-  const plaf=Math.min(rev*.18,FISCAL.reer_plafond);
-  const cot=getAnnualCot('r'),rend=g('r-rend')/100,sol=g('r-sol'),dro=g('r-dro'),rpd=g('r-rpd');
-  const plafD=Math.max(0,Math.min(rev*.18,FISCAL.reer_plafond)+dro-rpd);
-  const remb=economieImpot(rev,cot),rembFed=remb*getP(rev).tf/getP(rev).t,rembQc=remb*getP(rev).tq/getP(rev).t;
-  const cout=Math.max(0,cot-remb);
-  const st=cot<=plafD?`<span class="ok">✓ Dans le plafond</span>`:`<span class="warn-txt">⚠ Dépasse le plafond</span>`;
-  let val=sol; for(let i=0;i<yrs;i++) val=(val+cot)*(1+rend);
-
-  $('r-res').innerHTML=rr('Plafond REER 2027',fmt(plaf))+rr('Plafond disponible (après RPDB)',fmt(plafD))+rr('Statut cotisation',st)+rr("Taux marginal",fp(tm))+rr("Palier d'imposition",`Palier ${PAL.findIndex(p=>rev>=p.min&&rev<p.max)+1}`)+`<div style="height:8px"></div>`+rr('Remboursement fédéral',fmt(rembFed))+rr('Remboursement Québec',fmt(rembQc))+rr('REMBOURSEMENT TOTAL',`<span style="color:var(--grn);font-size:16px;font-weight:700">${fmt(remb)}</span>`)+rr('Coût réel',`<span style="color:var(--org);font-weight:700">${fmt(cout)}</span>`);
-
-  $('r-proj').innerHTML=rr('Années restantes',yrs+' ans')+rr('Cotisation annuelle',fmt(cot))+rr('Rendement',fp(rend))+rt('Valeur à la retraite',fmt(val));
-
-  // Synchroniser le champ "Cotisation REER annuelle utilisée" de l'onglet REER ou CELI,
-  // sauf si l'utilisateur est justement en train d'y taper (éviter de lui couper le clavier)
-  const cotVerdictEl = document.getElementById('rr-cot-verdict');
-  if (cotVerdictEl && document.activeElement !== cotVerdictEl) cotVerdictEl.value = Math.round(cot);
-
-  const tm2=marg(rev2), plaf2=Math.min(rev2*.18,FISCAL.reer_plafond), remb2=economieImpot(rev2,getAnnualCot('r-cot2'));
-  $('conj-res').innerHTML=rr('Taux marginal conjoint(e)',fp(tm2))+rr('Plafond REER conjoint(e)',fmt(plaf2))+rr('Remboursement conjoint(e)',`<span class="ok">${fmt(remb2)}</span>`,'hi')+rr('Total remboursements couple',`<span class="ok">${fmt(remb+remb2)}</span>`,'hi');
-
-  const enfAges = getEnfantsAges();
-  drawImpactKPI(rev, enf, rev2, age, enfAges);
-  drawImpactTable(rev, enf, rev2, tm, tm2, age, enfAges);
-  drawOpportunityBanner(rev, enf, rev2, age, enfAges);
-  drawChart(rev,tm,enf,rev2,age,enfAges);
-  drawReerCeliVerdict(rev, tm, age, ret, val, cot, cout, rend, sol);
-
+  updateEnfantsAges();
+  const pane = $('pane-reer'), m = rxLire(), n = m.ages.length, ret = rxM === 'ret';
+  pane.classList.toggle('duo', rxCouple);
+  $('rr-conjoint-col').style.display = rxCouple ? '' : 'none';
+  $('rx-seul-f').style.display = !rxCouple && !n ? '' : 'none'; $('rx-garde-f').style.display = n ? '' : 'none';
+  document.querySelectorAll('.rx-enf').forEach(e => e.style.display = n ? '' : 'none');
+  const so = [[m.fg + m.cpe > 0, 'Frais de garde'], [m.med > 0, 'Frais médicaux'], [m.ramq, 'RAMQ'], [!ret && g('rx-crcd') > 0, 'CRCD']].filter(x => x[0]).map(x => x[1]); $('rx-s6').textContent = so.join(', ') || 'Facultatif : garde, frais médicaux, RAMQ' + (ret ? '' : ', CRCD');
+  document.querySelectorAll('.rx-65').forEach(e => e.style.display = m.p[0].age >= 65 ? '' : 'none');
+  document.querySelectorAll('.rx-652').forEach(e => e.style.display = rxCouple && m.p[1].age >= 65 ? '' : 'none');
+  document.querySelectorAll('.rx-srgf').forEach(e => e.style.display = m.p.some(x => x.age >= 65) ? '' : 'none');
+  const limite = m.an === 2026 ? '1er mars 2027' : '29 février 2028';
+  $('rx-an-note').textContent = ret ? 'Le retrait est imposé l\'année où il est fait.' : 'Pour un versement fait au plus tard le ' + limite + '.';
+  $('rx-s1').textContent = (rxCouple ? 'En couple' : 'Sans conjoint') + ', ' + m.p[0].age + ' ans' + (n ? ', ' + n + ' enfant' + (n > 1 ? 's' : '') : '');
+  $('rx-s2').textContent = F0(rxRev(m.p[0])) + ' par année';
+  if (rxCouple) $('rx-s3').textContent = F0(rxRev(m.p[1])) + ' par année';
+  const avant = rxMenage(m);
+  ret ? rxVueRetrait(m, avant) : rxVueCot(m, avant);
+  rxHyp(m, ret);
 }
 
-// ══ REER vs CELI — verdict adapté au profil (sans onglet dédié) ══
-let rrFutRevManual = false;
-// Estimation simplifiée du revenu imposable à la retraite POUR CE profil précis :
-// RRQ proportionnel au revenu actuel (vs MGA), PSV pleine (avant récupération),
-// et retrait FERR minimum sur le solde REER projeté à l'âge de retraite.
-function estimRevenuRetraiteReer(rev, age, ret, val){
-  const MGA=FISCAL.rrq_mga, RRQ_MAX_65=FISCAL.rrq_rente_max_65_annuel, PSV_PLEINE=FISCAL.psv_annuel;
-  const rrqEst = Math.min(1, rev/MGA) * RRQ_MAX_65;
-  const ferrRetrait = val * ferrMin(Math.max(65, ret));
-  let psvEst = PSV_PLEINE;
-  let revuBrut = rrqEst + ferrRetrait + psvEst;
-  // Récupération PSV si le revenu combiné dépasse le seuil
-  if (revuBrut > PSV_SEUIL) {
-    const recup = Math.min(psvEst, (revuBrut - PSV_SEUIL) * PSV_TAUX);
-    psvEst = Math.max(0, psvEst - recup);
+function rxLignes(m, b, a, srg){
+  const L = [], noms = m.couple ? [', vous', ', conjoint(e)'] : [''];
+  const add = (t, x, y, sens, tous) => { if (tous || Math.abs(y - x) > .5) L.push([t, x, y, sens * (y - x)]); };
+  L.push(['Impôt et crédits de ' + m.an]);
+  b.q.forEach((x, i) => { add('Impôt fédéral' + noms[i], x.fed, a.q[i].fed, -1, !i); add('Impôt du Québec' + noms[i], x.qc, a.q[i].qc, -1, !i); add('Récupération de la PSV' + noms[i], x.recup, a.q[i].recup, -1); });
+  add('Crédit fédéral, fonds de travailleurs', 0, a.q[0].ftqF, 1); add('Crédit du Québec, fonds de travailleurs', 0, a.q[0].ftqQ, 1);
+  add('Crédit du Québec, CRCD', 0, a.crcd, 1); add('Crédit pour frais de garde (Québec)', b.garde, a.garde, 1); add('Crédits remboursables, frais médicaux', b.medR, a.medR, 1);
+  add('Prime d\'assurance médicaments (RAMQ)', b.ramq, a.ramq, -1); add('Cotisation au Fonds des services de santé', b.fss, a.fss, -1);
+  add('Prime au travail (Québec)', b.pat, a.pat, 1); add('Allocation pour les travailleurs (fédéral)', b.act, a.act, 1);
+  const k = L.length, per = 'Aides de juillet ' + (m.an + 1) + ' à juin ' + (m.an + 2); L.push([per]);
+  add('Allocation canadienne pour enfants', b.ace, a.ace, 1); add('Allocation famille (Québec)', b.af, a.af, 1);
+  add('Crédit pour la solidarité', b.sol, a.sol, 1); add('Allocation pour l\'épicerie (ancien crédit TPS)', b.ep, a.ep, 1);
+  if (srg) L.push(['Supplément de revenu garanti', srg[0], srg[1], srg[1] - srg[0]]);
+  if (L.length === k + 1) L.pop();
+  return L;
+}
+function rxTable(L, lab, tot){
+  return '<table class="rx-t"><thead><tr><th></th><th>Avant</th><th>Après</th><th>' + lab + '</th></tr></thead><tbody>' + L.map(r => r.length === 1 ? `<tr class="s"><td colspan="4">${r[0]}</td></tr>` : `<tr><td>${r[0]}</td><td>${F0(r[1])}</td><td>${F0(r[2])}</td><td>${rxEc(r[3])}</td></tr>`).join('') + `<tr class="tot"><td>Total</td><td></td><td></td><td>${rxEc(tot)}</td></tr></tbody></table>`;
+}
+
+function rxVueCot(m, avant){
+  const cot = getAnnualCot('r'), cot2 = rxCouple ? g('r-cot2-input') : 0, freq = +$('r-freq-val').value;
+  const d1 = rxDroits('r-dro', m.p[0], m.an), d2 = rxCouple ? rxDroits('r-dro2', m.p[1], m.an) : { v: 0 }, ftq = Math.min(g('rx-ftq'), cot), crcd = Math.min(5000, g('rx-crcd'));
+  const ded = c => Math.min(c, d1.v), dd2 = Math.min(cot2, d2.v);
+  const f = c => rxGain(avant, rxAvec(m, ded(c), dd2, ftq, crcd));
+  const apres = rxAvec(m, ded(cot), dd2, ftq, crcd), G = rxGain(avant, apres), total = cot + cot2 + crcd, net = total - G.tot;
+  const exc = rxPos(cot - d1.v), exc2 = rxPos(cot2 - d2.v), suiv = f(cot + 1000).tot - G.tot, plein = cot + 1000 <= d1.v;
+
+  $('r-freq-equiv').textContent = freq === 1 ? 'Soit ' + F0(cot / 12) + ' par mois.' : 'Soit ' + F0(cot) + ' par année.';
+  $('rx-s4').textContent = F0(cot) + ' par année';
+  const dr = (d, x) => (d.avis ? 'Maximum selon l\'avis de cotisation : ' : 'Estimé à 18 % du salaire : ') + F0(d.d) + '.' + (d.rap ? ' S\'ajoutent ' + F0(d.rap) + ' de remboursement du RAP, qui n\'utilisent pas de droits.' : '') + (d.avis ? '' : ' Entrez le montant de l\'avis pour inclure les droits inutilisés.') + (x > 0 ? ' Dépassement de ' + F0(x) + '.' : '');
+  $('rx-d1').textContent = dr(d1, exc); $('rx-d1').classList.toggle('bad', exc > 0);
+  if (rxCouple) { $('rx-d2').textContent = dr(d2, exc2); $('rx-d2').classList.toggle('bad', exc2 > 0); }
+
+  const avert = exc + exc2 > 0 ? `<div class="w">${F0(exc + exc2)} dépassent le maximum déductible. Cette partie ne réduit pas l'impôt cette année, et un excédent de plus de 2 000 $ est pénalisé de 1 % par mois.</div>` : '';
+  rxCarte('Économie totale estimée', G.tot, (rxCouple ? 'Le ménage place ' : 'Placement de ') + F0(total) + (crcd ? ', CRCD compris' : '') + (total > 0 ? ', dont ' + rxPct(G.tot / total) + ' revient en impôt et en aides.' : '.'),
+    G, ['Impôt et crédits de ' + m.an, 'Aides en plus, ' + (m.an + 1) + ' à ' + (m.an + 2)], ['Coût net estimé', net], 1,
+    '<p>Le remboursement réel dépend de l\'impôt déjà retenu sur la paie. Les aides sont versées à part, à compter de juillet ' + (m.an + 1) + '.</p>' + avert);
+
+  const max = Math.ceil(Math.max(d1.v * 1.1, cot * 1.25, 5000) / 1000) * 1000;
+  rxCurseur(cot, max, plein ? `Les prochains 1 000 $ rapporteraient ${F0(suiv)} (${rxPct(suiv / 1000)}).` : 'Le maximum déductible est atteint ou presque.');
+  const L = rxLignes(m, avant, apres); $('rx-det').innerHTML = rxTable(L, 'Gain', G.tot);
+  $('rx-ch-t').innerHTML = 'Combien cotiser ?<small>Selon le montant versé</small>';
+  rxDraw = { f, max, x: cot, lim: d1.v, noms: ['Impôt et crédits', 'Aides'], s: 1 }; rxDessin();
+  const rows = [cot - 2000, cot - 1000, cot, cot + 1000, cot + 2000].filter(c => c >= 0);
+  $('rx-tab').innerHTML = '<table class="rx-t"><thead><tr><th>Cotisation</th><th>Économie</th><th>Coût net</th></tr></thead><tbody>' + rows.map(c => { const t = f(c).tot; return `<tr class="${c === cot ? 'me' : ''}"><td>${F0(c)}</td><td>${F0(t)}</td><td>${F0(c + cot2 + crcd - t)}</td></tr>`; }).join('') + '</tbody></table>' + (rxCouple ? '<p class="rx-h">Pour tout le ménage. La cotisation du conjoint reste fixe.</p>' : '');
+
+  // Budget net
+  const bud = g('rx-bud'), base0 = cot2 - f(0).tot; let cb = 0;
+  for (let c = 0; c <= d1.v; c += 50) { if (c + cot2 - f(c).tot - base0 <= bud) cb = c; else break; }
+  const cn = cb + cot2 - f(cb).tot - base0;
+  $('rx-bud-r').innerHTML = `<p class="rx-say">Avec ${F0(bud)} de sa poche, le client peut verser <b>${F0(cb)}</b> au REER. ${cn < bud - 60 ? 'C\'est le maximum déductible : le coût net serait de ' + F0(cn) + '.' : F0(cb - cn) + ' reviennent en impôt et en aides.'}</p><button type="button" class="rt-chip" onclick="rxMontant(${cb})">Utiliser ${F0(cb)}</button>`;
+
+  // Couple
+  if (rxCouple) {
+    const t = total || 10000, sc = [1, .75, .5, .25, 0].map(r => { const a = t * r, b = t - a; return { a, b, ok: a <= d1.v + 1 && b <= d2.v + 1, t: rxGain(avant, rxAvec(m, Math.min(a, d1.v), Math.min(b, d2.v), 0)).tot }; });
+    const ok = sc.filter(s => s.ok), best = ok.length ? ok.reduce((x, y) => y.t > x.t + 1 ? y : x) : null, pire = ok.length ? Math.min(...ok.map(s => s.t)) : 0;
+    const qui = best && (best.a >= best.b ? (best.b ? F0(best.a) + ' pour vous et ' + F0(best.b) + ' pour le conjoint' : 'vous versez tout') : (best.a ? F0(best.b) + ' pour le conjoint et ' + F0(best.a) + ' pour vous' : 'le conjoint verse tout'));
+    $('rx-qui').innerHTML = `<p class="rx-say">${!best ? 'Aucune de ces répartitions ne respecte les droits de chacun. Entrez les montants des avis de cotisation.' : best.t - pire < 25 ? 'La répartition change peu de chose ici : l\'écart est de ' + F0(best.t - pire) + '.' : 'Le plus avantageux : <b>' + qui + '</b>, soit ' + F0(best.t - pire) + ' de plus que la moins bonne répartition.'}</p><table class="rx-t"><thead><tr><th>Vous</th><th>Conjoint(e)</th><th>Économie</th></tr></thead><tbody>` + sc.map(s => `<tr class="${s === best ? 'me' : ''}"><td>${F0(s.a)}</td><td>${F0(s.b)}</td><td>${s.ok ? F0(s.t) : 'Dépasse les droits'}</td></tr>`).join('') + '</tbody></table><p class="rx-h">Sans les crédits de fonds de travailleurs. Un REER de conjoint permet aussi à celui qui gagne plus de déduire, et à l\'autre de retirer.</p>';
   }
-  return {revuRetraite: Math.round(rrqEst + ferrRetrait + psvEst), rrqEst, psvEst, ferrRetrait};
+
+  // Maintenant ou plus tard
+  const fu = g('rx-fut'), moi = G.tot - f(0).tot;
+  if (fu > 0 && cot > 0) {
+    const m2 = Object.assign({}, m, { p: m.p.map((x, i) => i ? x : Object.assign({}, x, { sal: fu, sa: 0 })) }), av2 = rxAvec(m2, 0, dd2, 0);
+    const sans = f0 => rxGain(rxAvec(m, 0, dd2, 0), rxAvec(m, ded(cot), dd2, 0)).tot, now = sans(), plus = rxGain(av2, rxAvec(m2, ded(cot), dd2, 0)).tot, e = plus - now;
+    $('rx-fut-r').innerHTML = `<div class="rx-vs"><div class="${e < 50 ? 'win' : ''}">Déduire maintenant<b>${F0(now)}</b></div><div class="${e >= 50 ? 'win' : ''}">Déduire plus tard<b>${F0(plus)}</b></div></div><p class="rx-say">${Math.abs(e) < 50 ? 'Résultat presque égal : mieux vaut déduire maintenant et toucher l\'argent plus tôt.' : e > 0 ? 'Attendre rapporterait ' + F0(e) + ' de plus. La cotisation se fait quand même aujourd\'hui, on reporte seulement la déduction. À comparer avec ' + F0(now) + ' disponibles dès cette année.' : 'Déduire maintenant rapporte ' + F0(-e) + ' de plus.'}</p><p class="rx-h">Mêmes règles fiscales pour les deux années, sans les crédits de fonds de travailleurs.</p>`;
+  } else $('rx-fut-r').innerHTML = '<p class="rx-h">Entrez un salaire prévu pour comparer.</p>';
+
+  // REER ou CELI : impôt seulement, car les aides changent quand les enfants grandissent
+  const impMoi = G.imp - f(0).imp, age = m.p[0].age, aRet = Math.max(age + 1, g('rr-ret')), ans = aRet - age, r = g('r-rend') / 100, cout = rxPos(cot - impMoi);
+  let val = g('r-sol'), vN = 0, vC = 0; for (let i = 0; i < ans; i++) { val = (val + cot) * (1 + r); vN = (vN + cot) * (1 + r); vC = (vC + cout) * (1 + r); }
+  const es = estimRevenuRetraiteReer(m.p[0].sal, age, aRet, val); if (!rrFutRevManual) $('rr-fut-rev').value = es.revuRetraite;
+  const tR = marg(g('rr-fut-rev')), nR = vN * (1 - tR), dif = nR - vC;
+  $('rr-fut-rev-note').innerHTML = rrFutRevManual ? 'Revenu entré à la main. <a href="#" onclick="rrFutRevManual=false;calcReer();return false" style="color:inherit">Revenir à l\'estimation</a>' : 'Estimation en dollars non indexés : RRQ ' + F0(es.rrqEst) + ', PSV ' + F0(es.psvEst) + ', minimum du FERR ' + F0(es.ferrRetrait) + '.';
+  $('r-verdict').innerHTML = cot > 0 ? `<div class="rx-vs" style="margin-top:12px"><div class="${dif >= 0 ? 'win' : ''}">REER, net d'impôt<b>${F0(nR)}</b>${F0(cot)} par année, imposé à ${rxPct(tR)} au retrait</div><div class="${dif < 0 ? 'win' : ''}">CELI<b>${F0(vC)}</b>${F0(cout)} par année, même effort pour le client</div></div><p class="rx-say">${Math.abs(dif) < .03 * Math.max(nR, vC) ? 'Les deux se valent sur le plan de l\'impôt. Le CELI garde l\'avantage de la souplesse.' : dif > 0 ? 'Le REER laisse ' + F0(dif) + ' de plus à ' + aRet + ' ans.' : 'Le CELI laisse ' + F0(-dif) + ' de plus à ' + aRet + ' ans.'}${G.aid > 50 ? ' Le REER ajoute aussi ' + F0(G.aid) + ' d\'aides cette année, non comptées ici.' : ''}</p><p class="rx-h">Avec le solde actuel, le REER atteindrait ${F0(val)} avant impôt à ${aRet} ans.</p>` : '<p class="rx-h">Entrez une cotisation pour comparer.</p>';
+  rxEtat = { m, L, G, montant: cot, total, net, tot: G.tot, lab: 'Gain' }; rxScenVue();
 }
-function drawReerCeliVerdict(rev, tm, age, ret, val, cot, cout, rend, sol){
-  const el = document.getElementById('r-verdict');
-  const inputEl = document.getElementById('rr-fut-rev');
-  const noteEl = document.getElementById('rr-fut-rev-note');
-  if(!el || !inputEl) return;
 
-  const estim = estimRevenuRetraiteReer(rev, age, ret, val);
-  if (!rrFutRevManual) inputEl.value = estim.revuRetraite;
+function rxVueRetrait(m, avant){
+  const w = g('rx-w'), min = Math.min(w, g('rx-wmin')), srg = m.p.some(x => x.age >= 65) ? g('rx-srg') : 0;
+  const pS = x => Math.min(srg, .5 * x);
+  const f = x => { const G = rxGain(avant, rxRetrait(m, x)); return { imp: -G.imp, aid: -G.aid + pS(x), tot: -G.tot + pS(x) }; };
+  const apres = rxRetrait(m, w), G = f(w), net = w - G.tot, lib = w - min, tx = lib <= 5000 ? .19 : lib <= 15000 ? .24 : .29, ret = lib * tx, ecart = G.imp - ret;
+  $('rx-s5').textContent = F0(w);
+  rxCarte('Montant conservé', net, 'Sur un retrait de ' + F0(w) + (w > 0 ? ', le client garde ' + rxPct(net / w) + '.' : '.'), G, ['Impôt et crédits de ' + m.an, 'Aides en moins' + (m.an ? ', ' + (m.an + 1) + ' à ' + (m.an + 2) : '')], ['Retenu à la source' + (lib > 0 ? ' (' + Math.round(tx * 100) + ' %)' : ''), ret], -1,
+    `<p>${Math.abs(ecart) < 25 ? 'La retenue couvre à peu près l\'impôt réel.' : ecart > 0 ? 'La retenue ne suffit pas : prévoir environ ' + F0(ecart) + ' à payer au printemps ' + (m.an + 1) + '.' : 'La retenue dépasse l\'impôt réel : environ ' + F0(-ecart) + ' reviendraient au printemps ' + (m.an + 1) + '.'}</p>`);
+  const max = Math.ceil(Math.max(w * 1.5, 30000) / 5000) * 5000;
+  const s = f(w + 1000).tot - G.tot; rxCurseur(w, max, `Les prochains 1 000 $ retirés coûteraient ${F0(s)} (${rxPct(s / 1000)}).`);
+  const L = rxLignes(m, avant, apres, srg > 0 ? [srg, srg - pS(w)] : null); $('rx-det').innerHTML = rxTable(L, 'Écart', -G.tot);
+  $('rx-ch-t').innerHTML = 'Combien retirer ?<small>Coût selon le montant</small>';
+  rxDraw = { f, max, x: w, lim: Infinity, noms: ['Impôt et crédits', 'Aides perdues'], s: -1 }; rxDessin();
+  const rows = [...new Set([5000, 10000, 15000, 20000, 30000, w])].filter(x => x > 0).sort((a, b) => a - b);
+  $('rx-tab').innerHTML = '<table class="rx-t"><thead><tr><th>Retrait</th><th>Impôt</th><th>Aides perdues</th><th>Net</th></tr></thead><tbody>' + rows.map(x => { const t = f(x); return `<tr class="${x === w ? 'me' : ''}"><td>${F0(x)}</td><td>${F0(t.imp)}</td><td>${F0(t.aid)}</td><td>${F0(x - t.tot)}</td></tr>`; }).join('') + '</tbody></table>';
+  rxEtat = { m, L, G, montant: w, total: w, net, tot: -G.tot, ret, lab: 'Écart' }; rxScenVue();
+}
 
-  const revRetraiteUtilise = parseFloat(inputEl.value) || 0;
-  const tmRetraite = marg(revRetraiteUtilise);
+let rxEtat = null;
+function rxCarte(k, v, phrase, G, noms, net, s, notes){
+  const a = rxPos(G.imp), b = rxPos(G.aid), t = a + b || 1, sg = x => rxEc(s * x);
+  $('rx-card').innerHTML = `<div class="rx-card"><div class="k">${k}</div><div class="v">${F0(v)}</div><p>${phrase}</p><div class="bar"><i style="width:${a / t * 100}%;background:#D4A800"></i>${b > .5 ? `<i style="width:${b / t * 100}%;background:#5B9BD5"></i>` : ''}</div><div class="l"><span><i class="rx-dot" style="background:#D4A800"></i>${noms[0]}</span><b>${sg(G.imp)}</b></div><div class="l"><span><i class="rx-dot" style="background:#5B9BD5"></i>${noms[1]}</span><b>${sg(G.aid)}</b></div><div class="net"><span>${net[0]}</span><b>${F0(net[1])}</b></div>${notes}</div>`;
+}
+function rxCurseur(x, max, txt){
+  const r = $('rx-range'); if (document.activeElement !== r || +r.max < x) r.max = max; r.value = x;
+  $('rx-range-l').textContent = rxM === 'ret' ? 'Essayer un autre retrait' : 'Essayer une autre cotisation'; $('rx-range-v').textContent = F0(x); $('rx-next').textContent = txt;
+}
+function rxGarder(){ if (!rxEtat) return; rxScen = rxScen.filter(s => s.montant !== rxEtat.montant).concat({ montant: rxEtat.montant, tot: rxEtat.tot, net: rxEtat.net }).slice(-4).sort((a, b) => a.montant - b.montant); rxScenVue(); }
+function rxScenVue(){
+  const r = rxM === 'ret';
+  $('rx-scen').innerHTML = rxScen.length ? `<div class="rx-box" style="padding:12px 18px 16px"><table class="rx-t"><thead><tr><th>Scénarios gardés</th><th>${r ? 'Coût' : 'Économie'}</th><th>${r ? 'Net conservé' : 'Coût net'}</th><th></th></tr></thead><tbody>` + rxScen.map((s, i) => `<tr><td>${F0(s.montant)}</td><td>${F0(Math.abs(s.tot))}</td><td>${F0(s.net)}</td><td><button type="button" aria-label="Retirer ce scénario" onclick="rxScen.splice(${i},1);rxScenVue()" style="border:0;background:none;color:inherit;font-size:18px;cursor:pointer;padding:4px 8px">×</button></td></tr>`).join('') + '</tbody></table></div>' : '';
+}
 
-  if (noteEl) noteEl.textContent = rrFutRevManual
-    ? 'Valeur ajustée manuellement — ne tient plus compte de la mise à jour automatique.'
-    : `Estimé pour ce profil : RRQ ${fmt(Math.round(estim.rrqEst))} + PSV ${fmt(Math.round(estim.psvEst))} + retrait FERR min. ${fmt(Math.round(estim.ferrRetrait))} (sur ${fmt(Math.round(val))} projeté au REER à ${ret} ans).`;
-
-  const ecartPts = Math.round((tm - tmRetraite) * 100);
-  let verdict, explication, winnerClass, icon;
-  if (ecartPts >= 2) {
-    verdict = 'REER généralement avantagé pour ce profil';
-    winnerClass='reer-wins'; icon='🏆';
-    explication = `Un écart de ${ecartPts} points en faveur du REER : la déduction vaut plus aujourd'hui que l'impôt payé au retrait.`;
-  } else if (ecartPts <= -2) {
-    verdict = 'CELI généralement avantagé pour ce profil';
-    winnerClass='celi-wins'; icon='🏆';
-    explication = `Le revenu de retraite projeté serait imposé à un taux plus élevé qu'aujourd'hui. Cotiser au CELI (sans déduction, retrait libre d'impôt) évite ce désavantage.`;
+// ── Graphique (or : impôt, bleu : aides) ──
+function rxDessin(){
+  const D = rxDraw, svg = $('rx-svg'); if (!D || !svg) return;
+  const W = Math.max(280, svg.parentElement.clientWidth || 600), H = 250, l = 50, r = 14, t = 22, b = 40, w = W - l - r, h = H - t - b;
+  const C = i => i ? 'var(--c-aid)' : 'var(--c-imp)', X = v => l + v / D.max * w;
+  const pasX = D.max <= 12000 ? 2000 : D.max <= 30000 ? 5000 : D.max <= 60000 ? 10000 : 20000;
+  $('rx-leg').innerHTML = D.noms.map((x, i) => `<span><i class="rx-dot" style="background:${C(i)}"></i>${x}</span>`).join('');
+  let s = '', pts = [], Y, pour = rxCh === 't';
+  if (!pour) {
+    const N = 60; for (let i = 0; i <= N; i++) { const c = D.max * i / N; pts.push(Object.assign({ c }, D.f(c))); }
+    const top = Math.max(...pts.map(p => p.tot), 100), e = Math.pow(10, Math.floor(Math.log10(top))), pas = top / e > 5 ? 2 * e : top / e > 2 ? e : e / 2, mx = Math.ceil(top / pas) * pas; Y = v => t + h - rxPos(v) / mx * h;
+    for (let v = 0; v <= mx + 1; v += pas) s += `<line x1="${l}" x2="${W - r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rx-ln)"/><text x="${l - 6}" y="${Y(v) + 4}" text-anchor="end">${v >= 1000 ? (v / 1000).toLocaleString('fr-CA') + ' k$' : v + ' $'}</text>`;
+    const li = k => pts.map(p => X(p.c).toFixed(1) + ',' + Y(k(p)).toFixed(1));
+    const bas = li(p => p.imp), haut = li(p => p.tot);
+    s += `<polygon points="${X(0)},${Y(0)} ${bas.join(' ')} ${X(D.max)},${Y(0)}" fill="var(--c-imp)" opacity=".28"/><polygon points="${bas.join(' ')} ${haut.slice().reverse().join(' ')}" fill="var(--c-aid)" opacity=".4"/>`;
+    s += `<polyline points="${bas.join(' ')}" fill="none" stroke="var(--c-imp)" stroke-width="2"/><polyline points="${haut.join(' ')}" fill="none" stroke="var(--c-aid)" stroke-width="2"/>`;
   } else {
-    verdict = 'Écart fiscal quasi neutre pour ce profil';
-    winnerClass='tied'; icon='⚖️';
-    explication = `Taux actuel et taux estimé à la retraite sont proches. Sur le strict plan fiscal, REER et CELI donnent un résultat net similaire pour ce client.`;
+    const tr = D.max <= 15000 ? 1000 : D.max <= 40000 ? 2000 : 5000;
+    for (let c = 0; c < D.max - 1; c += tr) { const a = D.f(c), z = D.f(c + tr); pts.push({ c, c2: c + tr, imp: (z.imp - a.imp) / tr, aid: (z.aid - a.aid) / tr, tot: (z.tot - a.tot) / tr }); }
+    const mx = Math.max(.5, Math.ceil(Math.max(...pts.map(p => p.tot)) * 10 + .2) / 10); Y = v => t + h - rxPos(v) / mx * h;
+    for (let v = 0; v <= mx + .01; v += mx > .6 ? .2 : .1) s += `<line x1="${l}" x2="${W - r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rx-ln)"/><text x="${l - 6}" y="${Y(v) + 4}" text-anchor="end">${Math.round(v * 100)} %</text>`;
+    pts.forEach(p => { const x = X(p.c) + 1, bw = X(p.c2) - X(p.c) - 2, y1 = Y(p.imp), y2 = Y(rxPos(p.imp) + rxPos(p.aid));
+      if (p.imp > .001) s += `<rect x="${x}" y="${y1}" width="${bw}" height="${Y(0) - y1}" rx="2" fill="var(--c-imp)"/>`; if (p.aid > .001) s += `<rect x="${x}" y="${y2}" width="${bw}" height="${rxPos(y1 - y2 - 2)}" rx="2" fill="var(--c-aid)"/>`; });
   }
-
-  // ── Projection en dollars : REER (brut puis net d'impôt au retrait) vs CELI ──
-  // Le CELI est simulé avec le MÊME coût réel pour le client que le REER
-  // (cot - remboursement d'impôt), car c'est ce que le client peut réellement
-  // se permettre d'investir chaque année sans le REER pour réduire son coût.
-  let valCeli=0; for(let i=0;i<Math.max(1,ret-age);i++) valCeli=(valCeli+cout)*(1+rend);
-  const valReerNet = val*(1-tmRetraite);
-  let dollarWinnerClass, dollarIcon, dollarVerdict;
-  if (valReerNet >= valCeli*1.02) { dollarWinnerClass='reer-wins'; dollarIcon='🏆'; dollarVerdict='REER gagnant en dollars nets à la retraite'; }
-  else if (valCeli >= valReerNet*1.02) { dollarWinnerClass='celi-wins'; dollarIcon='🏆'; dollarVerdict='CELI gagnant en dollars nets à la retraite'; }
-  else { dollarWinnerClass='tied'; dollarIcon='⚖️'; dollarVerdict='Résultat net très similaire entre les deux'; }
-
-  const pts=[];
-  const palierActuel = PAL.findIndex(p=>rev>=p.min&&rev<p.max)+1;
-  if (g('rr-enf')>0 && ecartPts>-2) pts.push(`Avec des enfants à charge, le REER garde un avantage additionnel : le remboursement d'impôt inclut aussi la hausse de l'ACE, de l'Allocation famille et/ou de la Prime au travail (voir le graphique d'impact ci-dessous).`);
-  if (ecartPts>-2 && ecartPts<2) pts.push(`Le CELI garde toutefois l'avantage de la flexibilité : retraits libres d'impôt en tout temps, droits récupérés l'année suivante, et aucun effet sur les prestations basées sur le revenu (SRG, PSV) à la retraite.`);
-  if (tm >= 0.45) pts.push(`Taux marginal actuel élevé (palier ${palierActuel}) — la déduction REER vaut particulièrement cher maintenant.`);
-
-  el.innerHTML = `
-    <div class="rc-hero">
-      <div class="rc-col today">
-        <div class="rc-lbl">Aujourd'hui</div>
-        <div class="rc-val">${fp(tm)}</div>
-        <div class="rc-sub">Taux marginal à la cotisation<br>(palier ${palierActuel})</div>
-      </div>
-      <div class="rc-vs">VS</div>
-      <div class="rc-col retraite">
-        <div class="rc-lbl">À la retraite</div>
-        <div class="rc-val">${fp(tmRetraite)}</div>
-        <div class="rc-sub">Taux marginal estimé au retrait<br>(revenu : ${fmt(Math.round(revRetraiteUtilise))})</div>
-      </div>
-    </div>
-    <div class="rc-winner ${winnerClass}">
-      <div class="rw-icon">${icon}</div>
-      <div>
-        <div class="rw-title">${verdict}</div>
-        <div class="rw-desc">${explication}</div>
-      </div>
-    </div>
-
-    <div style="font-size:11px;font-weight:700;color:var(--gry);text-transform:uppercase;letter-spacing:.5px;margin:18px 0 8px">Projeté à la retraite (${ret} ans), en dollars — basé sur ${fmt(Math.round(cot))} $/an cotisés</div>
-    <div class="rc-hero">
-      <div class="rc-col today">
-        <div class="rc-lbl">REER</div>
-        <div class="rc-val" style="font-size:26px">${fmt(Math.round(val))}</div>
-        <div class="rc-sub">Brut, avant impôt</div>
-        <div style="height:1px;background:rgba(255,255,255,.15);margin:10px 0"></div>
-        <div class="rc-val" style="font-size:26px;color:#FFD966">${fmt(Math.round(valReerNet))}</div>
-        <div class="rc-sub">Net, une fois retiré (${fp(tmRetraite)} d'impôt)</div>
-      </div>
-      <div class="rc-vs">VS</div>
-      <div class="rc-col retraite">
-        <div class="rc-lbl">CELI</div>
-        <div class="rc-val" style="font-size:26px">${fmt(Math.round(valCeli))}</div>
-        <div class="rc-sub">Net — aucun impôt au retrait</div>
-      </div>
-    </div>
-    <div class="rc-winner ${dollarWinnerClass}">
-      <div class="rw-icon">${dollarIcon}</div>
-      <div>
-        <div class="rw-title">${dollarVerdict}</div>
-        <div class="rw-desc">Le CELI est simulé avec le même coût réel pour le client que le REER (${fmt(Math.round(cout))}/an au lieu de ${fmt(Math.round(cot))}/an, puisque le REER coûte moins cher grâce au remboursement d'impôt) — c'est ce qu'il pourrait investir chaque année sans le REER.</div>
-      </div>
-    </div>
-
-    ${pts.length?'<div class="note" style="margin-top:10px">'+pts.join(' ')+'</div>':''}
-    <div class="note" style="margin-top:8px">Estimation indicative basée sur le profil entré ci-dessus (revenu, âge, âge de retraite, projection REER). Ne remplace pas une analyse de retraite complète (voir l'onglet Objectif retraite pour une projection détaillée).</div>
-  `;
+  for (let v = 0; v <= D.max; v += pasX) s += `<text x="${X(v)}" y="${H - b + 17}" text-anchor="middle">${v / 1000}${v ? ' k$' : ' $'}</text>`;
+  s += `<text x="${l + w / 2}" y="${H - 4}" text-anchor="middle">${D.s > 0 ? 'Cotisation' : 'Retrait'}</text>`;
+  if (D.lim < D.max) s += `<line x1="${X(D.lim)}" x2="${X(D.lim)}" y1="${t}" y2="${t + h}" stroke="#B3261E" stroke-dasharray="4 3"/><text x="${Math.min(W - 30, X(D.lim))}" y="${t - 8}" text-anchor="middle">${Math.abs(X(D.lim) - X(Math.min(D.x, D.max))) > 75 ? 'maximum' : ''}</text>`;
+  const ax = X(Math.min(D.x, D.max)); s += `<line x1="${ax}" x2="${ax}" y1="${t}" y2="${t + h}" stroke="var(--rx-tx)" stroke-width="1.5"/><text x="${Math.min(W - 40, Math.max(l + 30, ax))}" y="${t - 8}" text-anchor="middle" style="font-weight:700;fill:var(--rx-tx)">${F0(D.x)}</text><line id="rx-cx" y1="${t}" y2="${t + h}" stroke="var(--rx-mu)" stroke-dasharray="2 3" visibility="hidden"/>`;
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('height', H); svg.innerHTML = s;
+  svg.setAttribute('aria-label', (D.s > 0 ? 'Économie' : 'Coût') + ' selon le montant. Les chiffres sont dans le tableau dessous.');
+  const tip = $('rx-tip');
+  svg.onpointermove = e => { const bx = svg.getBoundingClientRect(), v = (e.clientX - bx.left - l) / w * D.max; if (v < 0 || v > D.max) { svg.onpointerleave(); return; }
+    const p = pour ? pts.find(q => v >= q.c && v < q.c2) || pts[pts.length - 1] : pts.reduce((a, q) => Math.abs(q.c - v) < Math.abs(a.c - v) ? q : a), cx = $('rx-cx'), px = X(pour ? (p.c + p.c2) / 2 : p.c);
+    cx.setAttribute('x1', px); cx.setAttribute('x2', px); cx.setAttribute('visibility', 'visible'); const u = pour ? rxPct : F0;
+    tip.innerHTML = `<b>${pour ? F0(p.c) + ' à ' + F0(p.c2) : F0(p.c)}</b><br>${D.noms[0]} : ${u(p.imp)}<br>${D.noms[1]} : ${u(p.aid)}<br>Total : ${u(p.tot)}`;
+    tip.style.opacity = 1; tip.style.left = Math.max(0, px > W / 2 ? px - tip.offsetWidth - 12 : px + 12) + 'px'; };
+  svg.onpointerleave = () => { tip.style.opacity = 0; $('rx-cx').setAttribute('visibility', 'hidden'); };
 }
 
-// ══ IMPACT CHART ══
-// Paramètres ACT (Allocation canadienne pour les travailleurs) — Québec, année d'imposition 2025
-// Indexés annuellement. Source : Chaire en fiscalité et en finances publiques (CFFP), Université de Sherbrooke.
-const ACT_PARAMS = {
-  seul:         {exclus:2400, taux:.373, max:3812, seuilRed:14170, tauxRed:.20},
-  couple_sans:  {exclus:3600, taux:.373, max:5943, seuilRed:21787, tauxRed:.20},
-  monoparental: {exclus:2400, taux:.20,  max:2044, seuilRed:14342, tauxRed:.20},
-  couple_avec:  {exclus:3600, taux:.239, max:3808, seuilRed:22008, tauxRed:.20},
-};
-const ACT_EXEMPTION_2E = 16386;
+function rxHypL(m, ret){
+  const h = ['Impôt fédéral et du Québec de ' + m.an + ', avec les crédits de base, d\'âge, de retraite, de conjoint et les cotisations RRQ, RQAP et assurance-emploi.',
+    m.an === 2026 ? 'Aides selon les montants annoncés pour juillet 2027 à juin 2028.' : 'Les aides de juillet 2028 à juin 2029 ne sont pas encore annoncées : on utilise celles de 2027-2028.',
+    'L\'allocation fédérale pour les travailleurs utilise les paramètres québécois de 2025, les derniers publiés.',
+    'Non calculés : crédits pour handicap, frais de scolarité, dons, impôt minimum, prestations parentales et CNESST.'];
+  if (m.ramq) h.push('Prime RAMQ de toute l\'année. Les seuils de ' + m.an + ' sont estimés en indexant ceux de 2025.');
+  if (m.fg + m.cpe > 0) h.push('Frais de garde : crédit du Québec sur la garde non subventionnée, et déduction fédérale réclamée par le conjoint au revenu le plus bas.' + (m.an === 2027 ? ' Seuils du Québec de 2027 obtenus par indexation.' : ''));
+  if (m.p.some(x => x.sa > 0)) h.push('Travail autonome : revenu net après dépenses. Les deux parts du RRQ et du RQAP sont prises en compte.');
+  if (m.p.some(x => x.sa + x.aut + x.dd + x.ds + x.gc > RX_P[m.an].fss[0])) h.push('Fonds des services de santé : on suppose que la déduction REER ne réduit pas cette cotisation.');
+  if (m.p.some(x => x.rap > 0)) h.push('RAP : les premiers dollars versés servent au remboursement exigé. La partie non remboursée s\'ajoute au revenu.');
+  if (!ret && g('rx-crcd') > 0) h.push('CRCD : crédit du Québec de 25 %, maximum 5 000 $. Ce n\'est pas un REER et ça ne donne pas de déduction.');
+  if (ret) h.push('SRG : réduction estimée à 50 ¢ par dollar retiré. Elle peut être plus forte à très faible revenu, à cause du supplément complémentaire.', 'Retenue à la source pour un seul retrait au Québec. Un REER de conjoint peut être imposé à la personne qui a cotisé.');
+  else if (g('rx-ftq') > 0) h.push('Fonds de travailleurs : 15 % au fédéral et 15 % au Québec, sur un maximum de 5 000 $. Une limite de revenu s\'appliquera à compter de 2028.');
+  return h;
+}
+function rxHyp(m, ret){ $('rx-hyp').innerHTML = '<ul>' + rxHypL(m, ret).map(x => '<li>' + x + '</li>').join('') + '</ul>'; }
 
-// Prime au travail générale — Québec, année d'imposition 2027 (distincte de l'ACT fédérale)
-const PAT_PARAMS = {
-  seul:         {exclus:2400, max:1244.91, seuilRed:13132},
-  couple_sans:  {exclus:3600, max:1941.14, seuilRed:20334},
-  monoparental: {exclus:2400, max:3219.60, seuilRed:13132},
-  couple_avec:  {exclus:3600, max:4183.50, seuilRed:20334},
-};
-const PAT_TAUX_RED = 0.10;
-
-// Allocation famille — Québec, année d'imposition 2027 (distincte de l'ACE fédérale)
-const AF_MAX_ENFANT=3165, AF_MIN_ENFANT=1259, AF_MONO_MAX=1111, AF_MONO_MIN=444;
-const AF_SEUIL_COUPLE=62169, AF_SEUIL_MONO=45328, AF_TAUX_RED=0.04;
-
-// PSV — récupération, revenu de 2027 (source : ARC).
-const PSV_SEUIL=FISCAL.psv_seuil_recup, PSV_TAUX=FISCAL.psv_taux_recup, PSV_MAX_ANNUEL=FISCAL.psv_annuel;
-const PSV_PLAFOND=PSV_SEUIL+PSV_MAX_ANNUEL/PSV_TAUX; // point où la PSV est entièrement récupérée
-
-// Calcule, pour un revenu/situation donnés, la ventilation marginale de chaque
-// mesure fiscale/aide gouvernementale par tranche de "step" $ cotisée au REER.
-// Réutilisé par le graphique (drawChart) et le tableau détaillé (drawImpactTable).
-// Fabrique les fonctions de calcul des aides (ACE, ACT, Prime travail, Alloc. famille)
-// pour un profil donné — réutilisée par calcImpactPts (paliers uniformes) et
-// calcImpactPtsBreaks (paliers personnalisés, ex. pour le début du graphique).
-function makeCreditFuncs(enf, rev2, enfAges){
-  // ACE (juillet 2027 à juin 2028) — source : ARC / CFFP.
-  // Montant de base : 8369$/enfant sous 6 ans, 7062$/enfant 6-17 ans. Si les âges précis sont
-  // fournis (enfAges), le montant de base exact est calculé enfant par enfant ; sinon, 7062$/enfant
-  // par défaut (hypothèse prudente : le montant réel peut être plus élevé si un enfant a moins de 6 ans).
-  // Réduction à 2 paliers selon le NOMBRE d'enfants (ceci, en revanche, est exact peu importe l'âge) :
-  //   39 231$-85 001$ : 7%(1 enf.) / 13,5%(2) / 19%(3) / 23%(4+)
-  //   au-delà de 85 001$ : 3,2%(1) / 5,7%(2) / 8%(3) / 9,5%(4+)
-  const ACE_SEUIL1=FISCAL.ace_seuil1, ACE_SEUIL2=FISCAL.ace_seuil2;
-  const ACE_TIER1={1:.07,2:.135,3:.19}, ACE_TIER2={1:.032,2:.057,3:.08};
-  function aceF(r){
-    if(enf<=0) return 0;
-    const base = (enfAges && enfAges.length===enf) ? enfAges.reduce((s,a)=>s+(a<6?8369:7062),0) : enf*7062;
-    const t1 = ACE_TIER1[enf] ?? .23, t2 = ACE_TIER2[enf] ?? .095;
-    let reduction=0;
-    if(r>ACE_SEUIL1) reduction += (Math.min(r,ACE_SEUIL2)-ACE_SEUIL1)*t1;
-    if(r>ACE_SEUIL2) reduction += (r-ACE_SEUIL2)*t2;
-    return Math.max(0, base-reduction);
-  }
-  const actCat = enf>0 ? (rev2>0?'couple_avec':'monoparental') : (rev2>0?'couple_sans':'seul');
-  const actIsCouple = actCat==='couple_sans'||actCat==='couple_avec';
-  function actF(rn){
-    const p=ACT_PARAMS[actCat];
-    const travail = actIsCouple ? (rn+rev2) : rn;
-    const base = Math.min(p.max, p.taux*Math.max(0, travail-p.exclus));
-    const exemption = actIsCouple ? Math.min(rev2, ACT_EXEMPTION_2E) : 0;
-    const netRed = Math.max(0, (actIsCouple?rn+rev2:rn) - exemption);
-    const reduction = p.tauxRed*Math.max(0, netRed-p.seuilRed);
-    return Math.max(0, base-reduction);
-  }
-  function patF(rn){
-    const p=PAT_PARAMS[actCat];
-    const familyNet = actIsCouple ? rn+rev2 : rn;
-    const reduction = PAT_TAUX_RED*Math.max(0, familyNet-p.seuilRed);
-    return Math.max(0, p.max-reduction);
-  }
-  function afF(rn){
-    if(enf<=0) return 0;
-    const isMono = actCat==='monoparental';
-    const totalMax = enf*AF_MAX_ENFANT + (isMono?AF_MONO_MAX:0);
-    const totalMin = enf*AF_MIN_ENFANT + (isMono?AF_MONO_MIN:0);
-    const seuil = isMono ? AF_SEUIL_MONO : AF_SEUIL_COUPLE;
-    const familyNet = actIsCouple ? rn+rev2 : rn;
-    const reduction = AF_TAUX_RED*Math.max(0, familyNet-seuil);
-    return Math.max(totalMin, totalMax-reduction);
-  }
-  return {aceF, actF, patF, afF, actCat};
+// Revenu de retraite approximatif pour ce profil : RRQ selon le salaire, PSV, minimum du FERR sur le solde projeté
+function estimRevenuRetraiteReer(rev, age, ret, val){
+  const rrqEst = Math.min(1, rev / FISCAL.rrq_mga) * FISCAL.rrq_rente_max_65_annuel, ferrRetrait = val * ferrMin(Math.max(65, ret));
+  const brut = rrqEst + ferrRetrait + FISCAL.psv_annuel, psvEst = rxPos(FISCAL.psv_annuel - rxPos(brut - PSV_SEUIL) * PSV_TAUX);
+  return { revuRetraite: Math.round(rrqEst + ferrRetrait + psvEst), rrqEst, psvEst, ferrRetrait };
 }
 
-function calcImpactPts(rev, enf, rev2, step, maxC, age, enfAges){
-  rev2 = rev2 || 0;
-  const {aceF, actF, patF, afF} = makeCreditFuncs(enf, rev2, enfAges);
-
-  const pts=[];
-  const plafond = Math.min(maxC||85000, rev);
-  for(let c=step;c<=plafond;c+=step){
-    if(c>rev+step) break;
-    const rn=Math.max(0,rev-c), rp=Math.max(0,rev-(c-step));
-    const imp=(marg(rp)+marg(rn))/2*step;
-    const ace=Math.max(0,aceF(rn)-aceF(rp));
-    const act=Math.max(0,actF(rn)-actF(rp));
-    const pat=Math.max(0,patF(rn)-patF(rp));
-    const af=Math.max(0,afF(rn)-afF(rp));
-    const sol=Math.max(0,Math.max(0,rp-43195)-Math.max(0,rn-43195))*0.06;
-    const psv=(age>=65&&rev>PSV_SEUIL)?Math.max(0,(Math.min(PSV_PLAFOND,rp)-Math.min(PSV_PLAFOND,rn))*PSV_TAUX):0;
-    pts.push({c,imp,ace,act,pat,af,sol,psv,eff:(imp+ace+act+pat+af+sol+psv)/step});
-  }
-  return pts;
-}
-
-// Variante à paliers personnalisés (largeur variable), ex. [0,1000,3000,5000,10000,15000,...]
-// pour détailler le tout début de la cotisation avant de continuer par tranches de 5000$.
-function calcImpactPtsBreaks(rev, enf, rev2, breakpoints, age, enfAges){
-  rev2 = rev2 || 0;
-  const {aceF, actF, patF, afF} = makeCreditFuncs(enf, rev2, enfAges);
-  const pts=[];
-  for(let i=1;i<breakpoints.length;i++){
-    const lo=breakpoints[i-1], hi=Math.min(breakpoints[i], rev);
-    const w=hi-lo;
-    if(w<=0) break;
-    const rn=Math.max(0,rev-hi), rp=Math.max(0,rev-lo);
-    const imp=(marg(rp)+marg(rn))/2*w;
-    const ace=Math.max(0,aceF(rn)-aceF(rp));
-    const act=Math.max(0,actF(rn)-actF(rp));
-    const pat=Math.max(0,patF(rn)-patF(rp));
-    const af=Math.max(0,afF(rn)-afF(rp));
-    const sol=Math.max(0,Math.max(0,rp-43195)-Math.max(0,rn-43195))*0.06;
-    const psv=(age>=65&&rev>PSV_SEUIL)?Math.max(0,(Math.min(PSV_PLAFOND,rp)-Math.min(PSV_PLAFOND,rn))*PSV_TAUX):0;
-    pts.push({c:hi,w,imp,ace,act,pat,af,sol,psv,eff:(imp+ace+act+pat+af+sol+psv)/w});
-    if(hi>=rev) break;
-  }
-  return pts;
-}
-
-// Trouve le montant cumulatif à partir duquel toutes les aides bonifiées (ACE, ACT, Prime travail,
-// Alloc. famille, Solidarité, PSV) sont épuisées — au-delà, seul le remboursement d'impôt standard continue.
-function findSeuilEpuisement(fine){
-  let seuil = 0;
-  for(const t of fine){
-    if((t.ace+t.act+t.pat+t.af+t.sol+t.psv) > 0.5) seuil = t.c;
-  }
-  return seuil;
-}
-
-// Paliers personnalisés partagés : plus détaillés au tout début (0-1k-3k-5k), puis tranches de 5000$.
-// Utilisés PARTOUT (bannière KPI, bannière comparaison, graphique) pour que la « tranche la plus
-// payante » affichée soit toujours la même valeur, peu importe où elle apparaît à l'écran.
-function getImpactBreakpoints(rev){
-  const breakpoints=[0,1000,3000,5000];
-  for(let c=10000;c<=Math.min(85000,rev)+5000;c+=5000) breakpoints.push(c);
-  return breakpoints;
-}
-function getBestTranche(rev, enf, rev2, age, enfAges){
-  const pts = calcImpactPtsBreaks(rev, enf, rev2, getImpactBreakpoints(rev), age, enfAges);
-  if(!pts.length) return null;
-  const best = pts.reduce((a,b)=>b.eff>a.eff?b:a, pts[0]);
-  return {pts, best};
-}
-
-function drawImpactKPI(rev, enf, rev2, age, enfAges){
-  const zone = $('imp-kpi-zone');
-  if(!zone) return;
-  const bt = getBestTranche(rev, enf, rev2, age, enfAges);
-  if(!bt){ zone.innerHTML=''; return; }
-  const best = bt.best;
-  const fine = calcImpactPts(rev, enf, rev2, 250, undefined, age, enfAges);
-  const seuil = findSeuilEpuisement(fine);
-  zone.innerHTML = `
-    <div style="display:flex;gap:14px;flex-wrap:wrap;margin-bottom:18px">
-      <div style="flex:1;min-width:220px;background:linear-gradient(135deg,#0F0F0F,#2E2E2E);border-radius:var(--r-lg);padding:18px 20px;color:#fff">
-        <div style="font-size:10px;text-transform:uppercase;letter-spacing:.6px;color:var(--gold-br);font-weight:700;margin-bottom:6px">★ Tranche la plus payante</div>
-        <div style="font-size:26px;font-weight:800;line-height:1.15">${fmt(best.c-best.w+1)} – ${fmt(best.c)}</div>
-        <div style="font-size:12px;color:rgba(255,255,255,.7);margin-top:5px">${fp(best.eff)} de retour combiné par dollar cotisé dans cette tranche</div>
-      </div>
-      <div style="flex:1;min-width:220px;background:var(--gold-p);border-radius:var(--r-lg);padding:18px 20px">
-        <div style="font-size:10px;text-transform:uppercase;letter-spacing:.6px;color:#7F6000;font-weight:700;margin-bottom:6px">Montant idéal pour capter toutes les aides</div>
-        <div style="font-size:26px;font-weight:800;color:var(--ink);line-height:1.15">${fmt(seuil)}</div>
-        <div style="font-size:12px;color:#7F6000;margin-top:5px">Au-delà : remboursement d'impôt standard seulement, sans les bonis (ACE, ACT, etc.)</div>
-      </div>
-    </div>`;
-}
-
-// Bannière comparant le rendement de la meilleure tranche vs une tranche après épuisement des aides
-function drawOpportunityBanner(rev, enf, rev2, age, enfAges){
-  const zone = $('imp-opportunity-zone');
-  if(!zone) return;
-  const fine = calcImpactPts(rev, enf, rev2, 250, undefined, age, enfAges);
-  if(!fine.length){ zone.innerHTML=''; return; }
-  const seuil = findSeuilEpuisement(fine);
-  const maxC = fine[fine.length-1].c;
-  if(seuil+5000 > maxC || seuil<=0){ zone.innerHTML=''; return; } // pas assez de marge pour comparer, ou aucune aide bonifiée applicable
-
-  const sumRange = (lo,hi) => {
-    const slice = fine.filter(t=>t.c>lo && t.c<=hi);
-    const s = k => slice.reduce((a,t)=>a+t[k],0);
-    return {imp:s('imp'),ace:s('ace'),act:s('act'),pat:s('pat'),af:s('af'),sol:s('sol'),psv:s('psv')};
-  };
-  const totalOf = o => o.imp+o.ace+o.act+o.pat+o.af+o.sol+o.psv;
-
-  // Même tranche « la plus payante » que celle affichée dans le KPI du haut ET dans le graphique
-  // (★), calculée une seule fois par getBestTranche(), pour que les trois affichages soient
-  // toujours cohérents entre eux.
-  const bt = getBestTranche(rev, enf, rev2, age, enfAges);
-  if(!bt){ zone.innerHTML=''; return; }
-  const best = bt.best;
-  const bestLo = best.c-best.w, bestHi = best.c;
-  const bestSlice = sumRange(bestLo, bestHi);
-  const bestTotal = totalOf(bestSlice);
-  const bestEff = bestTotal/(bestHi-bestLo);
-
-  const after = sumRange(seuil, seuil+5000);
-  const afterTotal = totalOf(after);
-  const afterEff = afterTotal/5000;
-
-  zone.innerHTML = `
-    <div style="display:flex;align-items:center;gap:16px;background:#FEF2F2;border:1px solid #FCA5A5;border-radius:var(--r-lg);padding:14px 18px;margin-top:14px;flex-wrap:wrap">
-      <div style="font-size:22px;flex-shrink:0">⚖️</div>
-      <div style="flex:1;min-width:260px;font-size:12px;color:#7F1D1D;line-height:1.7">
-        <strong>Comparaison :</strong> la tranche la plus payante (${fmt(bestLo+1)} – ${fmt(bestHi)}, ★ ci-dessus) rapporte
-        <strong style="color:#166534">${fmt(Math.round(bestTotal))}</strong> (${fp(bestEff)}) —
-        alors que 5 000 $ cotisés <strong>une fois les aides bonifiées épuisées</strong> (au-delà de ${fmt(seuil)}) ne rapportent plus que
-        <strong style="color:#991B1B">${fmt(Math.round(afterTotal))}</strong> (${fp(afterEff)}), soit le remboursement d'impôt standard sans les bonis. Cela reste un rendement réel — juste beaucoup moins élevé.
-      </div>
-    </div>`;
-}
-
-function drawImpactTable(rev, enf, rev2, tm, tm2, age, enfAges){
-  const zone = $('imp-table-zone');
-  if(!zone) return;
-  const hasConjoint = rev2>0;
-  const fine = calcImpactPts(rev, enf, rev2, 250, 100000, age, enfAges);
-  if(!fine.length){ zone.innerHTML=''; return; }
-  const seuil = findSeuilEpuisement(fine);
-  const maxDispo = fine[fine.length-1].c;
-
-  const clientPrio = tm >= tm2;
-  const tmPrio = clientPrio ? tm : tm2;
-  const labelPrio = clientPrio ? 'vous' : 'conjoint(e)';
-
-  // Montants ANNUELS déjà reçus sans aucune cotisation REER (point de départ, pour contexte).
-  // ACE, ACT, Prime au travail et Allocation famille ont des formules de "niveau" calculables
-  // directement au revenu actuel ; la Solidarité et la PSV ne sont modélisées qu'en réduction
-  // marginale ici et n'ont pas de montant de base absolu fiable à afficher.
-  const {aceF, actF, patF, afF} = makeCreditFuncs(enf, rev2, enfAges);
-  const baseAce = aceF(rev), baseAct = actF(rev), basePat = patF(rev), baseAf = afF(rev);
-  const baseHtml = (baseAce+baseAct+basePat+baseAf) > 1 ? `
-    <div style="background:#F8FAFC;border:1px solid var(--gry-l);border-radius:var(--r-lg);padding:14px 18px;margin-bottom:14px">
-      <div style="font-size:11px;font-weight:700;color:var(--gry);text-transform:uppercase;letter-spacing:.4px;margin-bottom:8px">📌 Ce que vous recevez déjà — sans aucune cotisation REER (point de départ)</div>
-      <div style="display:flex;gap:20px;flex-wrap:wrap;font-size:12px;color:#374151">
-        ${baseAce>1?`<div><strong>${fmt(Math.round(baseAce))}/an</strong> ACE <span style="color:var(--gry)">(~${fmt(Math.round(baseAce/12))}/mois)</span></div>`:''}
-        ${baseAf>1?`<div><strong>${fmt(Math.round(baseAf))}/an</strong> Alloc. famille <span style="color:var(--gry)">(~${fmt(Math.round(baseAf/4))}/trimestre)</span></div>`:''}
-        ${baseAct>1?`<div><strong>${fmt(Math.round(baseAct))}/an</strong> ACT <span style="color:var(--gry)">(versé au printemps)</span></div>`:''}
-        ${basePat>1?`<div><strong>${fmt(Math.round(basePat))}/an</strong> Prime travail <span style="color:var(--gry)">(versé au printemps)</span></div>`:''}
-      </div>
-      <div style="font-size:10.5px;color:var(--gry);margin-top:8px">Le tableau ci-dessous montre le <strong>gain additionnel</strong> généré par la cotisation REER — pas ce total de départ. Une cotisation s'ajoute à ces montants, elle ne les remplace pas.</div>
-    </div>` : '';
-
-  const recoHtml = hasConjoint ? `
-    <div style="background:#0F0F0F;border-radius:var(--r-lg);padding:14px 18px;margin-bottom:14px;display:flex;gap:12px;align-items:flex-start">
-      <div style="font-size:20px;flex-shrink:0">💡</div>
-      <div style="font-size:12px;color:rgba(255,255,255,.85);line-height:1.7">
-        <strong style="color:var(--gold-br)">Qui devrait cotiser en premier :</strong>
-        ${clientPrio?'Vous avez':'Votre conjoint(e) a'} le taux marginal le plus élevé (<strong style="color:#fff">${clientPrio?fp(tm):fp(tm2)}</strong> vs ${clientPrio?fp(tm2):fp(tm)}).
-        Priorisez les cotisations de <strong style="color:#fff">${labelPrio}</strong> — chaque dollar y génère un remboursement d'impôt plus élevé.
-        Les aides familiales (ACE, ACT, Prime au travail, Allocation famille, Solidarité) restent les mêmes peu importe qui cotise,
-        puisqu'elles dépendent du revenu familial total, pas de la personne qui cotise. <em>Vérifiez les droits de cotisation
-        disponibles de chacun avec le client avant de finaliser la répartition.</em>
-      </div>
-    </div>` : '';
-
-  const maxDetail = Math.min(100000, maxDispo);
-
-  // Passe 1 : calculer chaque palier + détecter quelles colonnes d'aide sont
-  // réellement utiles pour CE client (pour ne pas afficher des colonnes toujours vides).
-  const rowsData = [];
-  const colActive = {ace:false, af:false, act:false, pat:false, sol:false, psv:false};
-  let prevTotal = 0;
-  for(let target=1000; target<=maxDetail; target+=1000){
-    const slice = fine.filter(t=>t.c<=target);
-    const sum = k => slice.reduce((s,t)=>s+t[k],0);
-    const ace=sum('ace'), act=sum('act'), pat=sum('pat'), af=sum('af'), sol=sum('sol'), psv=sum('psv');
-    const imp = target*tmPrio;
-    const vals = {ace,af,act,pat,sol,psv};
-    const total = imp+ace+af+act+pat+sol+psv;
-    const marginal = total-prevTotal;
-    Object.keys(vals).forEach(k=>{ if(vals[k]>0.5) colActive[k]=true; });
-    rowsData.push({target, imp, ace, af, act, pat, sol, psv, total, marginal});
-    prevTotal = total;
-  }
-
-  const tauxBase = tmPrio; // taux marginal d'impôt "de base", une fois les bonis épuisés
-  const colDefs = [
-    ['ace','ACE'], ['af','Alloc. famille'], ['act','ACT'], ['pat','Prime travail'], ['sol','Solidarité'], ['psv','PSV']
-  ].filter(([k])=>colActive[k]);
-
-  // Groupement par moment de versement réel :
-  // - "Printemps" = reçu en un seul dépôt avec le remboursement d'impôt (impôt, ACT, Prime au travail)
-  // - "Étalé sur 12 mois" = versé mensuellement/trimestriellement, recalculé à partir de juillet suivant
-  //   (ACE, Allocation famille, Solidarité, récupération PSV évitée)
-  const printempsKeys = ['act','pat'];
-  const etaleKeys = ['ace','af','sol','psv'];
-  const colDefsPrintemps = colDefs.filter(([k])=>printempsKeys.includes(k));
-  const colDefsEtale = colDefs.filter(([k])=>etaleKeys.includes(k));
-
-  let rows='';
-  let bannerInserted = false;
-  let prevBonusSum = null;
-  rowsData.forEach(r=>{
-    const repart = hasConjoint ? `100% (${labelPrio})` : `100% vous`;
-    const printempsTotal = r.imp + r.act + r.pat;
-    const etaleTotal = r.ace + r.af + r.sol + r.psv;
-    const pctCum = r.target>0 ? Math.round(r.total/r.target*100) : 0;
-    const pctMarg = Math.round(r.marginal/1000*100);
-    const bonusSumCum = r.ace+r.af+r.act+r.pat+r.sol+r.psv; // cumulatif — plafonne, ne redescend jamais à 0
-
-    let pctBg='#F3F4F6', pctFg='#6B7280';
-    if(pctCum>=45){ pctBg='#DCFCE7'; pctFg='#166534'; }
-    else if(pctCum>=25){ pctBg='#FEF3C7'; pctFg='#92400E'; }
-    else { pctBg='#FEE2E2'; pctFg='#991B1B'; }
-
-    // Bannière insérée dès que le cumulatif des bonis cesse de progresser (plafonne)
-    const bonusGrowth = prevBonusSum!==null ? bonusSumCum-prevBonusSum : 999;
-    const justExhausted = prevBonusSum!==null && bonusGrowth<0.5 && bonusSumCum>0.5;
-    if(justExhausted && !bannerInserted){
-      bannerInserted = true;
-      rows += `<tr><td colspan="${6+colDefs.length+(colDefsEtale.length?1:0)}" style="background:#1F2937;color:#fff;text-align:center;font-weight:700;padding:9px;font-size:11px">
-        🎯 Aides bonifiées épuisées ici — au-delà, chaque dollar rapporte votre taux d'impôt de base (${fp(tauxBase)}), sans les bonis
-      </td></tr>`;
-    }
-    prevBonusSum = bonusSumCum;
-
-    rows += `<tr>
-      <td>${fmt(r.target)}</td>
-      <td style="font-size:10px;color:var(--gry);font-weight:500">${repart}</td>
-      <td>${fmt(Math.round(r.imp))}</td>
-      ${colDefsPrintemps.map(([k])=>`<td>${r[k]>0?fmt(Math.round(r[k])):'—'}</td>`).join('')}
-      <td style="font-weight:700;background:#EFF6FF;color:#1E3A8A">${fmt(Math.round(printempsTotal))}</td>
-      ${colDefsEtale.map(([k])=>`<td>${r[k]>0?fmt(Math.round(r[k])):'—'}</td>`).join('')}
-      ${colDefsEtale.length ? `<td style="font-weight:700;background:#FEF3E2;color:#92400E">${fmt(Math.round(etaleTotal))}</td>` : ''}
-      <td style="font-weight:600;color:${pctMarg<25?'#991B1B':pctMarg<45?'#92400E':'#166534'}">+${fmt(Math.round(r.marginal))} <span style="font-size:9px;color:var(--gry)">(${pctMarg}%)</span></td>
-      <td style="font-weight:700;background:${pctBg};color:${pctFg};border-radius:4px;text-align:center">${pctCum}%</td>
-    </tr>`;
-  });
-
-  zone.innerHTML = baseHtml + recoHtml + `
-    <div style="background:#EFF6FF;border-left:3px solid #2563EB;border-radius:0 var(--r) var(--r) 0;padding:12px 16px;margin-bottom:14px;font-size:12px;color:#1E3A8A;line-height:1.7">
-      💡 <strong>Comment lire ce tableau :</strong> tous les montants sont des <strong>totaux annuels</strong> — l'ACE et l'Allocation famille étant versées mensuellement/trimestriellement, divisez par 12 (ou 4) pour voir l'effet sur un chèque individuel. Tout n'arrive pas en même temps : la zone <strong style="color:#1E3A8A">bleue « Printemps »</strong> (impôt, ACT, Prime au travail) est reçue <strong>en un seul dépôt</strong> avec votre remboursement d'impôt. La zone <strong style="color:#92400E">orangée « Étalé sur 12 mois »</strong> (ACE, Allocation famille, Solidarité, PSV) est versée <strong>mensuellement ou trimestriellement</strong>, recalculée à partir de juillet suivant — pas un chèque unique. Les montants affichés sont le <strong>gain additionnel</strong> généré par la cotisation, pas ce que vous recevez déjà (voir l'encart ci-dessus). La colonne <strong>« Gain de cette tranche »</strong> montre le gain marginal du dernier 1 000 $ cotisé ; le <strong>« % retour »</strong> est une moyenne depuis 0 $ qui diminue une fois les bonis épuisés (voir la bannière grise).
-    </div>
-    <details class="faq-item" open style="border:1px solid var(--gry-l);border-radius:var(--r-lg);padding:0 14px">
-      <summary style="padding:12px 4px">Détail par tranche de 1 000 $ — jusqu'à ${fmt(maxDetail)}</summary>
-      <div class="faq-answer" style="padding:0 0 14px">
-        <div style="overflow-x:auto;max-height:480px;overflow-y:auto;border:1px solid var(--gry-l);border-radius:8px">
-          <table class="tbl" style="font-size:10.5px;white-space:nowrap">
-            <thead style="position:sticky;top:0;z-index:1">
-              <tr>
-                <th colspan="2" style="background:#0F0F0F"></th>
-                <th colspan="${1+colDefsPrintemps.length+1}" style="background:#2563EB">💰 REÇU AU PRINTEMPS (remboursement)</th>
-                ${colDefsEtale.length ? `<th colspan="${colDefsEtale.length+1}" style="background:#D97706">📅 ÉTALÉ SUR 12 MOIS (prestations)</th>` : ''}
-                <th colspan="2" style="background:#0F0F0F"></th>
-              </tr>
-              <tr>
-              <th style="text-align:left">Cotisation</th>
-              <th>Qui cotise</th>
-              <th>Impôt évité<br><span style="font-weight:400;font-size:9px;color:#BFDBFE">(sans les aides)</span></th>
-              ${colDefsPrintemps.map(([,label])=>`<th>${label}</th>`).join('')}
-              <th>Printemps<br><span style="font-weight:400;font-size:9px;color:#BFDBFE">(cumulatif)</span></th>
-              ${colDefsEtale.map(([,label])=>`<th>${label}</th>`).join('')}
-              ${colDefsEtale.length ? `<th>Étalé/12 mois<br><span style="font-weight:400;font-size:9px;color:#FDE9C8">(cumulatif)</span></th>` : ''}
-              <th>Gain de cette tranche<br><span style="font-weight:400;font-size:9px;color:#9CA3AF">(marginal)</span></th>
-              <th>% retour<br><span style="font-weight:400;font-size:9px;color:#9CA3AF">(moyenne depuis 0$)</span></th>
-            </tr></thead>
-            <tbody>${rows}</tbody>
-          </table>
-        </div>
-        <div class="note" style="margin-top:10px"><strong>Impôt évité</strong> = remboursement d'impôt pur (fédéral + Québec) — c'est le montant garanti même une fois les aides épuisées. ${colDefs.length<6?`Les colonnes non applicables à ce profil (toujours à 0) ont été masquées. `:''}Le "—" indique qu'aucun montant n'est applicable à ce palier. <strong>Ce tableau ne tient pas compte des plafonds de cotisation disponibles</strong> — validez les droits réels du client avant de recommander un montant. Estimations indicatives.</div>
-      </div>
-    </details>
-  `;
-}
-
-function drawChart(rev,tm,enf,rev2,age,enfAges){
-  rev2 = rev2 || 0;
-  const svg=$('imp-svg');
-  const W=Math.max(500,svg.parentElement.offsetWidth||700);
-  svg.setAttribute('width',W);
-  const H=220,mL=46,mR=16,mT=18,mB=30,cW=W-mL-mR,cH=H-mT-mB;
-
-  // Paliers personnalisés : plus détaillés au tout début (0-1k-3k-5k), puis tranches de 5000$.
-  // Calcul partagé avec les bannières KPI (getBestTranche) pour que l'étoile (★) corresponde
-  // TOUJOURS à la même tranche affichée en haut de page — plus jamais deux calculs séparés.
-  const bt = getBestTranche(rev, enf, rev2, age, enfAges);
-  if(!bt){svg.innerHTML='<text x="20" y="30" font-size="12" fill="#999">Aucune donnée</text>';return;}
-  const pts = bt.pts, best = bt.best;
-
-  const segs=[['1E293B','475569','imp','Impôt (fédéral + Québec)'],['0D9488','2DD4BF','ace','Allocation canadienne pour enfants (ACE)'],['0284C7','38BDF8','af','Allocation famille (Québec)'],['7C3AED','A78BFA','act','Allocation canadienne pour travailleurs (ACT)'],['DB2777','F472B6','pat','Prime au travail (Québec)'],['D97706','FBBF24','sol','Crédit de solidarité (Québec)'],['64748B','94A3B8','psv','Récupération pension féd. (PSV)']];
-
-  // Précalcul : hauteur totale réelle de chaque tranche (croissance + bandes maintenues),
-  // pour que l'échelle verticale soit correcte même une fois les bandes maintenues ajoutées.
-  const preActivated = {}, preLastVal = {};
-  segs.forEach(([,,k])=>{ preActivated[k]=false; preLastVal[k]=0; });
-  const stackTotals = pts.map(t=>{
-    let sum=0;
-    segs.forEach(([,,k])=>{
-      const rate = t[k]/t.w;
-      const growing = rate > 0.0001;
-      if(growing){ preActivated[k]=true; preLastVal[k]=Math.max(preLastVal[k],rate); sum+=rate; }
-      else if(preActivated[k]) sum+=preLastVal[k];
-    });
-    return sum;
-  });
-  const maxE=Math.max(...stackTotals,.5);
-  const ys=v=>(v/Math.max(maxE*1.2,.55))*cH;
-  const bW=Math.max(8,Math.min(30,cW/pts.length*.75));
-  const xS=cW/pts.length;
-
-  // Dégradés + ombre douce pour chaque segment
-  let defs=`<defs>`;
-  segs.forEach(([c1,c2,k])=>{
-    defs+=`<linearGradient id="grad-${k}" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#${c2}"/><stop offset="100%" stop-color="#${c1}"/>
-    </linearGradient>`;
-  });
-  defs+=`<filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
-    <feDropShadow dx="0" dy="1" stdDeviation="1.2" flood-color="#000" flood-opacity="0.18"/>
-  </filter>`;
-  // Motifs hachurés pour les aides déjà maximisées (toujours reçues, mais qui ne croissent plus)
-  segs.forEach(([c1,,k])=>{
-    defs+=`<pattern id="held-${k}" width="6" height="6" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
-      <rect width="6" height="6" fill="#${c1}" opacity="0.35"/>
-      <line x1="0" y1="0" x2="0" y2="6" stroke="#${c1}" stroke-width="2.5" opacity="0.75"/>
-    </pattern>`;
-  });
-  defs+=`</defs>`;
-
-  // Suivi de l'activation de chaque aide à travers les tranches, pour distinguer
-  // « en croissance » (dégradé plein) de « déjà à son maximum, toujours reçue » (hachuré,
-  // à la même hauteur que sa dernière tranche de croissance — pas une petite bande arbitraire)
-  const activated = {};
-  const lastVal = {};
-  segs.forEach(([,,k])=>{ activated[k]=false; lastVal[k]=0; });
-
-  let h=defs+`<g transform="translate(${mL},${mT})">`;
-
-  // Fond doux alterné pour lisibilité
-  pts.forEach((t,i)=>{
-    if(i%2===1) h+=`<rect x="${i*xS}" y="0" width="${xS}" height="${cH}" fill="#FAFAFA"/>`;
-  });
-
-  const gridStep = maxE<=0.6 ? 0.1 : Math.ceil(maxE/6*10)/10;
-  Array.from({length:7},(_,i)=>i*gridStep).forEach(v=>{
-    const y=cH-ys(v);
-    if(y>=0&&y<=cH){
-      h+=`<line x1="0" y1="${y}" x2="${cW}" y2="${y}" stroke="#eef1f5" stroke-width="1" stroke-dasharray="3,3"/>`;
-      h+=`<text x="-6" y="${y+3}" font-size="9.5" fill="#9aa0a6" text-anchor="end" font-family="inherit">${Math.round(v*100)}%</text>`;
-    }
-  });
-
-  pts.forEach((t,i)=>{
-    const x=i*xS+(xS-bW)/2;
-    const isBest = t.c===best.c;
-    let cy=0;
-    segs.forEach(([col,,k,label])=>{
-      const rate = t[k]/t.w;
-      const growing = rate > 0.0001; // aide en croissance dans cette tranche précise
-      if(growing) { activated[k]=true; lastVal[k]=Math.max(lastVal[k],rate); }
-      const isHeld = !growing && activated[k]; // déjà maximisée, mais toujours reçue
-
-      if(growing){
-        const h2=ys(rate);
-        if(h2<0.5) return;
-        const y=cH-cy-h2;
-        h+=`<rect x="${x}" y="${y}" width="${bW}" height="${h2}" fill="url(#grad-${k})" rx="3" filter="url(#softShadow)"><title>${label} : ${fmt(Math.round(t[k]))} (${fp(rate)}) — en croissance dans cette tranche</title></rect>`;
-        cy+=h2;
-      } else if(isHeld){
-        const h2=Math.max(4,ys(lastVal[k]));
-        const y=cH-cy-h2;
-        h+=`<rect x="${x}" y="${y}" width="${bW}" height="${h2}" fill="url(#held-${k})" rx="1.5"><title>${label} : déjà à son maximum (${fp(lastVal[k])} par dollar) — toujours reçue intégralement, mais ne croît plus dans cette tranche</title></rect>`;
-        cy+=h2;
-      }
-    });
-    // Marqueur étoile discret sur la tranche optimale
-    if(isBest){
-      h+=`<rect x="${x-2}" y="${cH-cy-2}" width="${bW+4}" height="${cy+2}" fill="none" stroke="#BF8F00" stroke-width="1.5" stroke-dasharray="3,2" rx="2"/>`;
-      h+=`<text x="${x+bW/2}" y="${cH-cy-8}" font-size="12" text-anchor="middle" fill="#BF8F00">★</text>`;
-    }
-    if(i%2===0||pts.length<=10)
-      h+=`<text x="${x+bW/2}" y="${cH+16}" font-size="9.5" fill="#888" text-anchor="middle" font-family="inherit">${t.c/1000}k</text>`;
-  });
-
-  // Ligne rouge — taux de retour effectif
-  const lp=pts.map((t,i)=>`${i*xS+xS/2},${cH-ys(t.eff)}`).join(' ');
-  h+=`<polyline points="${lp}" fill="none" stroke="#DC2626" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>`;
-  pts.forEach((t,i)=>{
-    h+=`<circle cx="${i*xS+xS/2}" cy="${cH-ys(t.eff)}" r="2.5" fill="#fff" stroke="#DC2626" stroke-width="2"><title>Retour effectif à ${fmt(t.c)} : ${fp(t.eff)}</title></circle>`;
-  });
-
-  h+=`</g>`;
-  svg.innerHTML=h;
-
-  // Légende HTML détaillée (plus lisible qu'une légende compacte dans le SVG)
-  const legZone = $('imp-legend-zone');
-  if(legZone){
-    const legDesc = {
-      imp:"Impôt évité — fédéral et provincial, selon votre taux marginal.",
-      ace:"ACE (fédéral) — augmente quand votre revenu net familial baisse. Calculée précisément selon l'âge de chaque enfant saisi ci-dessus.",
-      af:"Allocation famille (Québec) — distincte de l'ACE, avec un minimum garanti par enfant.",
-      act:"ACT (fédéral) — crédit remboursable pour travailleurs à revenu modeste. Cesse d'augmenter une fois le maximum atteint.",
-      pat:"Prime au travail (Québec) — équivalent provincial, distinct de l'ACT.",
-      sol:"Crédit de solidarité (Québec) — réduit progressivement au-dessus de 43 195 $. Une fois sous ce seuil, le maximum est déjà atteint et n'augmente plus.",
-      psv:"Récupération de la PSV — s'applique seulement à 65 ans et plus, au-delà de 97 801 $ de revenu (2027)."
-    };
-    let lh = `<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px 16px;margin-top:14px">`;
-    segs.forEach(([c1,,k,fullLabel])=>{
-      lh+=`<div style="display:flex;gap:8px;align-items:flex-start">
-        <span style="width:11px;height:11px;border-radius:50%;background:#${c1};flex-shrink:0;margin-top:3px"></span>
-        <span style="font-size:11px;color:var(--gry);line-height:1.5"><strong style="color:var(--ink)">${fullLabel.split(' (')[0]}</strong> — ${legDesc[k]}</span>
-      </div>`;
-    });
-    lh+=`<div style="display:flex;gap:8px;align-items:flex-start">
-      <span style="width:14px;height:2.5px;border-radius:2px;background:#DC2626;flex-shrink:0;margin-top:8px"></span>
-      <span style="font-size:11px;color:var(--gry);line-height:1.5"><strong style="color:var(--ink)">Retour effectif</strong> — somme de toutes les mesures ci-dessus, en % du montant cotisé dans cette tranche.</span>
-    </div>`;
-    lh+=`</div>`;
-    lh+=`<div style="display:flex;gap:8px;align-items:center;margin-top:10px;padding-top:10px;border-top:1px solid var(--gry-l)">
-      <span style="width:16px;height:11px;border-radius:2px;background:repeating-linear-gradient(45deg,#999,#999 2px,#ccc 2px,#ccc 4px);flex-shrink:0"></span>
-      <span style="font-size:11px;color:var(--gry);line-height:1.5">Bande <strong style="color:var(--ink)">hachurée</strong> — l'aide a déjà atteint son maximum ; elle est toujours reçue en entier, mais ne croît plus dans cette tranche.</span>
-    </div>`;
-    legZone.innerHTML = lh;
-  }
-
-  const actCat = enf>0 ? (rev2>0?'couple_avec':'monoparental') : (rev2>0?'couple_sans':'seul');
-  const catLabel={seul:'personne seule',couple_sans:'couple sans enfant',monoparental:'famille monoparentale',couple_avec:'couple avec enfant(s)'}[actCat];
-  $('imp-note').innerHTML=`<strong>Tranche optimale (★) : ${fmt(best.c-best.w+1)} – ${fmt(best.c)}</strong> — ${fp(best.eff)} de retour combiné par dollar cotisé.<br>
-  Calculé pour : ${catLabel}. Survolez une barre pour le détail exact. Estimations indicatives — plusieurs mesures dépendent aussi de facteurs non modélisés ici (garde d'enfants, autres revenus, admissibilité complète). Consultez un fiscaliste pour une analyse précise.`;
+// Résumé d'une page pour le client
+function rxPrint(){
+  calcReer(); const E = rxEtat, m = E.m, ret = rxM === 'ret', R = (a, b) => `<div class="rrow"><span class="rl">${a}</span><span class="rv">${b}</span></div>`, n = m.ages.length;
+  const st = ret ? [['Retrait brut', F0(E.montant)], ['Impôt et crédits', F0(E.G.imp)], ['Aides perdues', F0(E.G.aid)], ['Montant conservé', F0(E.net)]] : [['Placement', F0(E.total)], ['Impôt et crédits', F0(E.G.imp)], ['Aides en plus', F0(E.G.aid)], ['Coût net', F0(E.net)]];
+  const mes = (rxScen.length > 1 ? `<div class="rt-cot"><h3>Montants comparés</h3><div class="rt-cot-b"><table><tr><th>${ret ? 'Retrait' : 'Cotisation'}</th><th>${ret ? 'Coût' : 'Économie'}</th><th>${ret ? 'Net conservé' : 'Coût net'}</th></tr>${rxScen.map(s => `<tr><td>${F0(s.montant)}</td><td>${F0(Math.abs(s.tot))}</td><td>${F0(s.net)}</td></tr>`).join('')}</table></div></div>` : '');
+  $('reer-print').innerHTML = `<div class="rt-verdict"><div class="rv-title" style="grid-column:1/3">${ret ? 'Montant conservé : ' + F0(E.net) : 'Économie totale estimée : ' + F0(E.tot)}</div><div class="rv-stats">${st.map(x => `<div><span>${x[0]}</span><b>${x[1]}</b></div>`).join('')}</div></div>
+  <div class="card"><div class="ch nv">Situation</div><div class="cb">${R('Ménage', $('rx-s1').textContent)}${R(m.couple ? 'Vos revenus' : 'Revenus', F0(rxRev(m.p[0])))}${m.couple ? R('Revenus du conjoint', F0(rxRev(m.p[1]))) : ''}${n ? R('Âge des enfants', m.ages.join(', ')) : ''}${m.fg + m.cpe > 0 ? R('Frais de garde', F0(m.fg + m.cpe)) : ''}${m.med > 0 ? R('Frais médicaux', F0(m.med)) : ''}${m.ramq ? R('Assurance médicaments', 'RAMQ') : ''}${ret ? R('Retrait', F0(E.montant)) + R('Retenue à la source', F0(E.ret)) : R(m.couple ? 'Votre cotisation' : 'Cotisation', F0(E.montant)) + ((m.couple ? R('Cotisation du conjoint', F0(g('r-cot2-input'))) : '') + (g('rx-crcd') > 0 ? R('CRCD', F0(Math.min(5000, g('rx-crcd')))) : ''))}${R('Déclaration', m.an)}</div></div>
+  <div class="rt-cot"><h3>D'où vient le résultat</h3><div class="rt-cot-b"><table><tr><th></th><th>Avant</th><th>Après</th><th>${E.lab}</th></tr>${E.L.map(r => r.length === 1 ? `<tr><td colspan="4" style="color:#7a5a00">${r[0]}</td></tr>` : `<tr><td>${r[0]}</td><td>${F0(r[1])}</td><td>${F0(r[2])}</td><td>${rxEc(r[3])}</td></tr>`).join('')}<tr class="tot"><td>Total</td><td></td><td></td><td>${rxEc(E.tot)}</td></tr></table></div></div>${mes}
+  <div class="note">${rxHypL(m, ret).join(' ')}</div>`;
+  printPane('reer-print', ret ? 'Retrait REER ou FERR' : 'Cotisation REER');
 }
 
 // ══ REEE ══
@@ -9793,14 +9501,6 @@ function v2Wrap(fn, build) {
 }
 var V2F = n => fmt(Math.round(n));
 (function v2Heroes() {
-  v2Wrap('calcReer', function () {
-    const st = v2Row('#r-res', /statut/i), over = /dépasse/i.test(st);
-    const remb = v2Num(v2Row('#r-res', /remboursement total/i)), cout = v2Row('#r-res', /coût réel/i), tm = v2Row('#r-res', /taux marginal/i);
-    const val = v2Row('#r-proj', /valeur à la retraite/i), cot = v2Num(v2Row('#r-proj', /cotisation annuelle/i));
-    v2Hero('reer', over
-      ? { cls: 'warn', icon: '!', title: 'La cotisation dépasse le plafond REER', sub: 'Une cotisation de ' + V2F(cot) + ' par an dépasse les droits disponibles : l\'excédent n\'est pas déductible et peut entraîner une pénalité de 1 % par mois.', stats: [['Plafond disponible', v2Row('#r-res', /plafond disponible/i)], ['Taux marginal', tm], ['Valeur à la retraite', val]] }
-      : { cls: 'ok', icon: '✓', title: 'Vous récupérez ' + V2F(remb) + ' d\'impôt', sub: 'Cotisation de ' + V2F(cot) + ' par an : le coût réel après remboursement est de ' + cout + '. Valeur projetée à la retraite : ' + val + '.', stats: [['Remboursement d\'impôt', V2F(remb)], ['Coût réel', cout], ['Taux marginal', tm], ['Valeur à la retraite', val, 'good']] });
-  });
   v2Wrap('calcCeli', function () {
     const over = /dépasse/i.test(v2Row('#c-res', /statut/i));
     const solde = v2Row('#c-res', /solde/i), tot = v2Row('#c-res', /total cotisations/i), rend = v2Row('#c-res', /rendements/i), duree = v2Row('#c-res', /durée/i), mens = v2Row('#c-res', /cotisation mensuelle/i);
